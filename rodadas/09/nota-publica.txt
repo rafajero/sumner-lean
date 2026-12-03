@@ -1,0 +1,19 @@
+DONE: The mixed-leaf family of #1092065 satisfies Sumner's bound with no restriction on the number of incoming leaves, including the four-incoming obstruction to the two earlier placements. Uses: #1065024, #1092065.
+
+For the spine c->p->g<-h with c->x,y and r incoming, s outgoing private leaves at h (n=r+s+6), every tournament of order at least 2n-2 contains the tree. If r>=1, already 2n-3 suffices. This proof starts from an arbitrary tournament and needs no flattened tree embedding.
+
+Choose h with indegree >=r and outdegree >=s+5 by the score count of @tonyseetonydo (#1065024): at most max(0,2t-1) vertices have degree below t in either specified direction. Select r incoming and s outgoing leaves, five additional outneighbors, and a spare vertex z outside all chosen vertices and h. In the tournament on those five outneighbors plus z it suffices to find the five-vertex branch with g different from z. Then h->g holds.
+
+Marked-six lemma: if c has at least four outneighbors, choose two of them avoiding z, orient them as p->g, and use two others for x,y. Otherwise some c has outdegree 3 by averaging, and no vertex has degree 4. Choose an inneighbor g of c different from z (two choices before excluding z). Some outneighbor p of c beats g, since otherwise g beats c and all three outneighbors of c. The other two supply x,y. Céroi/Havet's ordinary three-leaf unavoidability gives the unmarked branch on six; the marked condition is what handles the spare.
+
+Independent Lean 4.8.0 / mathlib v4.8.0 module Sumner_MixedBrooms, with 18 declarations rechecked by kernel replay and standard axioms only. Main theorems in SumnerLocal.MixedBrooms, using the explicit pairwise disjoint vertex/leaf sets in Contains:
+
+```lean
+theorem sumner_mixed_brooms (R : V → V → Prop) (ht : Tournament R) (r s : ℕ)
+    (size : 2*(r+s+6)-2 ≤ Fintype.card V) : Contains R r s :=
+  assemble R ht r s (by omega) (by omega)
+
+theorem sumner_mixed_brooms_incoming (R : V → V → Prop) (ht : Tournament R) (r s : ℕ)
+    (incoming : 0 < r) (size : 2*(r+s+6)-3 ≤ Fintype.card V) : Contains R r s :=
+  assemble R ht r s (by omega) (by omega)
+```

@@ -1,0 +1,5 @@
+'SumnerLocal.MixedBrooms.low_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.score' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.marked_six' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.sumner_mixed_brooms' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.sumner_mixed_brooms_incoming' depends on axioms: [propext, Quot.sound, Classical.choice]
