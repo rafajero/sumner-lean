@@ -1,0 +1,44 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.two_marks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.trim' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.trimmed_guarantee' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.block' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.letters_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.block_count' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.cover' depends on axioms: [propext]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.marked_blocks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.vertex_count' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.spine_sumner' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.arbitrary_word' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.special_bend' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.seventeen_in_twentyfour' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.reads_blocks' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.explicit_word' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for all 15 targets.
+Kernel replay succeeded (815 declarations across rounds 9, 13, 14, 15, 16, 17, 18, 19 and 20).
+Decoded all 8191 orientation words of lengths 0 through 12.
+Verified all arcs and vertex assignments in 756 word/host instances.
+Checked 1216 roots on 64 hosts of order 19, with at most one bad root each.
+Verified all 17 vertices and 16 arcs in 130 tournaments of order 24.
