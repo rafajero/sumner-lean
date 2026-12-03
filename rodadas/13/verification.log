@@ -1,0 +1,25 @@
+'SumnerLocal.MixedBrooms.MixedCentre.distinct_roles' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.MixedBrooms.MixedCentre.marked_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.all_but_one' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.from_degrees' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.host_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.incoming_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.eleven_in_thirteen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.five_from_degrees' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.five_sumner_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.twelve_in_fifteen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.Sharp.host_order' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.MixedBrooms.MixedCentre.Sharp.joined_tournament' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.MixedBrooms.MixedCentre.Sharp.twins_fail' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.Sharp.exact_threshold' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.Sharp.two_in_one_out' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.Sharp.no_inward_iff' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.MixedBrooms.MixedCentre.Sharp.outward_only' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.MixedCentre.Sharp.all_orientations' depends on axioms: [propext, Quot.sound, Classical.choice]
+Kernel replay succeeded (101 declarations across rounds 9, 11 and 13).
+n=6, in=2, out=0, labelled hosts=32768, failing fixed pair=224
+n=7, in=2, out=0, labelled hosts=2097152, failing fixed pair=0
+n=7, in=2, out=1, labelled hosts=2097152, failing fixed pair=1248
+n=8, in=2, out=1, labelled hosts=268435456, failing fixed pair=0
+n=7, in=1, out=2, labelled hosts=2097152, failing fixed pair=880
+n=8, in=1, out=2, labelled hosts=268435456, failing fixed pair=0
