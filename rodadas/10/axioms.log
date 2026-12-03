@@ -1,0 +1,8 @@
+'SumnerLocal.MixedBrooms.ThreeChoices.marked_triples' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ThreeChoices.four_endpoints' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ThreeChoices.two_choices_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.MixedBrooms.ThreeChoices.from_degrees' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ThreeChoices.mixed_broom_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ThreeChoices.mixed_broom_incoming_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
