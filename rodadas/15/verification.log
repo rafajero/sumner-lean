@@ -1,0 +1,25 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+SevenIn: 286 terminal witnesses, maximum depth 17
+SevenOut: 231 terminal witnesses, maximum depth 15
+EightIn: 178 terminal witnesses, maximum depth 18
+EightOut: 84 terminal witnesses, maximum depth 15
+NineOut: 527 terminal witnesses, maximum depth 25
+'SumnerLocal.MixedBrooms.Attachment.Cover.sound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Cover.order_slots' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Cover.start' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Cover.SevenIn.upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Cover.SevenOut.upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Cover.EightIn.upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Cover.EightOut.upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Cover.NineOut.upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Cover.seven_outward_lower' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Cover.inward_frontier' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Cover.outward_frontier' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for all 11 targets.
+Kernel replay succeeded (1012 declarations across rounds 9, 13, 14 and 15).
+n=6, base classes=12, minimum possible g (in/out)=0/0
+n=7, base classes=56, minimum possible g (in/out)=2/3
+n=8, base classes=456, minimum possible g (in/out)=5/5
+n=9, three marked, outgoing: 29360128 block representatives and cross orientations checked; zero failures.
