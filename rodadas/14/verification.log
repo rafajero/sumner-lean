@@ -1,0 +1,17 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.MixedBrooms.Attachment.degrees_on' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.sufficient' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.four_marks' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.host_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Obstruction.edges_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Obstruction.marked_card' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Obstruction.marked_fails' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.exact_mark_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.one_leaf' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Examples.seven_inward' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Examples.eight_outward' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for all 11 targets.
+Kernel replay succeeded (87 declarations across rounds 9, 13 and 14).
+n=6, base classes=12, minimum possible g (in/out)=0/0
+n=7, base classes=56, minimum possible g (in/out)=2/3
+n=8, base classes=456, minimum possible g (in/out)=5/5
