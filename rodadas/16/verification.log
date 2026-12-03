@@ -1,0 +1,32 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.MixedBrooms.Attachment.PathFan.path_fan' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.PathFan.fan_obstruction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.PathFan.exact_fan_order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.graft' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.fork_guarantee' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.family_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.sumner_family' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.outward_saving' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.opposite_leaf_saving' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.Labelled.vertex_count' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.Labelled.realize' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.Labelled.embeds_sumner' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.Labelled.embeds_outward' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.Labelled.embeds_opposite_leaf' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Graft.Labelled.fifteen_in_twenty_three' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for all 15 targets.
+Kernel replay succeeded (660 declarations across rounds 9, 13, 14, 15 and 16).
+All 33867 labelled tournaments of orders 1 through 6 checked for all path lengths.
+15-vertex example: 14 arcs and injectivity verified on 258 hosts of order 23 (transitive, cyclic, 256 seeded random).
