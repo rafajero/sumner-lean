@@ -1,0 +1,21 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Run.witness_iff' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Run.push' depends on axioms: [propext]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Run.upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Run.lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Run.exact_marks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Run.family_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Run.sumner' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Run.sixteen_in_twentyfour' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for all 8 targets.
+Kernel replay succeeded (772 declarations across rounds 9, 13, 14, 15, 16, 17, 18 and 19).
+Backbone found in all 2131008 labelled mark tournaments of orders 4 through 7.
+Checked every root of the full branch on 144 hosts at cutoffs 2r+11 for r=0..5.
+Checked every forbidden root in 18 padded extremal hosts.
+Verified all 16 positions and 15 arcs of the full tree on 130 hosts of order 24.
