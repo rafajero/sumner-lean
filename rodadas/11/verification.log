@@ -1,0 +1,20 @@
+'SumnerLocal.MixedBrooms.ReversedSpine.marked_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.all_but_one' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.from_degrees' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.host_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.incoming_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.ten_in_twelve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.four_allowed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.at_most_three_bad' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.source_obstruction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.Sharp.host_order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.Sharp.joined_tournament' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.ReversedSpine.Sharp.upper_triangle_fails' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Kernel replay succeeded (56 declarations across rounds 9 and 11).
+5 vertices, 1024 labelled tournaments, minimum 2 possible endpoints.
+6 vertices, 32768 labelled tournaments, minimum 3 possible endpoints.
+7 vertices, 2097152 labelled tournaments, minimum 6 possible endpoints.
