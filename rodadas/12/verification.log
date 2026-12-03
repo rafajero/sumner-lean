@@ -1,0 +1,18 @@
+'SumnerLocal.MixedBrooms.OneInward.marked_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.OneInward.all_but_one' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.OneInward.from_degrees' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.OneInward.host_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.OneInward.incoming_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.OneInward.ten_in_eleven' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.OneInward.Sharp.host_order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.OneInward.Sharp.joined_tournament' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.OneInward.Sharp.three_bad' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.OneInward.Sharp.zero_obstruction' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.MixedBrooms.OneInward.Sharp.exact_threshold' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.MixedBrooms.OneInward.Sharp.one_each_threshold' depends on axioms: [propext, Quot.sound, Classical.choice]
+Kernel replay succeeded (78 declarations across rounds 9, 11 and 12).
+n=4, outward=0, hosts=64, minimum endpoints=1
+n=5, outward=0, hosts=1024, minimum endpoints=4
+n=5, outward=1, hosts=1024, minimum endpoints=2
+n=6, outward=1, hosts=32768, minimum endpoints=5
+n=7, outward=2, hosts=2097152, minimum endpoints=4
