@@ -1,0 +1,66 @@
+Lean 4.33.1. 51 declarations audited.
+
+OppositeStars — compiled with warnings as errors. Independent leanchecker exit 0.
+'SumnerLocal.dense_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OppositeStarsLowerBound — compiled with warnings as errors. Independent leanchecker exit 0.
+'SumnerLocal.dense_pair_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Sumner_PaiParaAvo — compiled with warnings as errors. Independent leanchecker exit 0.
+'SumnerLocal.ReverseAttachment.map_at' does not depend on any axioms
+'SumnerLocal.ReverseAttachment.two_others' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.stay_or_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.all_after_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.relocation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.tally_le' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.tally_const' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.host_order' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.by_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.signed_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.Sharp.cell_law' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.Sharp.tournament' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.Sharp.blocked_frame' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.Sharp.attachments' does not depend on any axioms
+'SumnerLocal.ReverseAttachment.Sharp.degree_at_anchor' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.Sharp.fixed_fails' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.Sharp.no_repair' depends on axioms: [propext, Quot.sound]
+
+Sumner_SegundaCopia — compiled with warnings as errors. Independent leanchecker exit 0.
+'SumnerLocal.ReverseAttachment.SecondCopy.flat_copy_iff' depends on axioms: [propext]
+'SumnerLocal.ReverseAttachment.SecondCopy.flat_spine' depends on axioms: [propext]
+'_private.Sumner_SegundaCopia.0.SumnerLocal.ReverseAttachment.SecondCopy.choosePair' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.ReverseAttachment.SecondCopy.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.SecondCopy.extend_fixed' depends on axioms: [propext]
+'SumnerLocal.ReverseAttachment.SecondCopy.rebuild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.SecondCopy.second_after_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ReverseAttachment.SecondCopy.from_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.SecondCopy.in_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.SecondCopy.sharp_reanchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Sumner_FolhasMistas — compiled with warnings as errors. Independent leanchecker exit 0.
+'_private.Sumner_FolhasMistas.0.SumnerLocal.ReverseAttachment.MixedLeaves.Boundary.four_into_three' depends on axioms: [propext]
+'SumnerLocal.ReverseAttachment.MixedLeaves.marked_arcs' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.outward_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.insert_incoming' depends on axioms: [propext]
+'SumnerLocal.ReverseAttachment.MixedLeaves.keep_hub' depends on axioms: [propext]
+'SumnerLocal.ReverseAttachment.MixedLeaves.at_new_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.pinned_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.two_sources' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.pinned_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.parent_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.three_sources' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.repair_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.same_spine' depends on axioms: [propext]
+'SumnerLocal.ReverseAttachment.MixedLeaves.signed_flat_copy_iff' depends on axioms: [propext]
+'SumnerLocal.ReverseAttachment.MixedLeaves.in_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.Boundary.law' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.Boundary.flat_present' depends on axioms: [propext]
+'SumnerLocal.ReverseAttachment.MixedLeaves.Boundary.old_failure' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.Boundary.incoming_exact' depends on axioms: [propext]
+'SumnerLocal.ReverseAttachment.MixedLeaves.Boundary.third_blocks_pin' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.Boundary.incoming_parent' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ReverseAttachment.MixedLeaves.Boundary.four_blocks_both' depends on axioms: [propext, Quot.sound]
+
