@@ -1,0 +1,27 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.LeafSlots.raw_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.LeafSlots.upper' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.LeafSlots.lower' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.LeafSlots.exact_marks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.LeafSlots.family_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.LeafSlots.family_two_n_minus_five' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.LeafSlots.fifteen_in_twentyone' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for all 7 targets.
+Kernel replay succeeded (768 declarations across rounds 9, 13, 14, 15, 16, 17 and 18).
+Checked every root in 408 host/orientation pairs at orders 14, 17 and 21.
+Exact obstructed root sets confirmed in 36 padded extremal hosts.
+All 14 arcs and 15 distinct vertices verified in 130 tournaments of order 21.
