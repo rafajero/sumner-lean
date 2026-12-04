@@ -1,0 +1,44 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 79 project modules.
+'SumnerLocal.ThreeArmBounds.permute_within_fibers' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.members_cons_card' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.reserve_le' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.pair_reserve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.pack_components' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.owner_parent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.threshold_necessary' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.threshold_sufficient' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.ofTree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.no_root_reserve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.padding' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.extra_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.pool_room' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.permutable' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.embed_original' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.at_sumner' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.byDemand_sorted' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.best_at_parent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.best_total' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.one_shared_dummy' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Rooting.shared_parents_on' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Rooting.by_reversal' depends on axioms: [propext, Quot.sound]
+Axiom audit passed for 22 declarations.
+Kernel replay succeeded for 1634 declarations in the round-32 dependency closure.
+Compiler-only auxiliaries excluded: 68. No checked declaration depends on them.
+n=2: 1 classes, 1 independent, 0 recovered, 0 outside.
+n=3: 3 classes, 3 independent, 0 recovered, 0 outside.
+n=4: 8 classes, 8 independent, 0 recovered, 0 outside.
+n=5: 27 classes, 27 independent, 0 recovered, 0 outside.
+n=6: 91 classes, 90 independent, 1 recovered, 0 outside.
+n=7: 350 classes, 346 independent, 2 recovered, 2 outside.
+n=8: 1376 classes, 1365 independent, 7 recovered, 4 outside.
+n=9: 5743 classes, 5713 independent, 22 recovered, 8 outside.
+n=10: 24635 classes, 24507 independent, 104 recovered, 24 outside.
+32234 classes, 624438 choices of root/orientation, 215802 source choices.
+First residual order 7; 2 classes at that order.
+  n=7 arcs 0>1 0>2 0>3 4>0 5>0 6>0; target 12; best 13; witness(es) 1R:1/2 2R:1/2 3R:1/2 4F:1/2 5F:1/2 6F:1/2
+  n=7 arcs 0>1 0>2 0>3 1>4 5>4 6>4; target 12; best 13; witness(es) 0F:1/2 2R:1/2 3R:1/2 4R:1/2 5F:1/2 6F:1/2
+34 of 38 misses meet the diameter-4 or directed-spine caterpillar theorem. The other 4 have orders [10].
+All three published tables reproduced exactly.
