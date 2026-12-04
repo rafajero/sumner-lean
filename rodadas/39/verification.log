@@ -1,0 +1,13 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 3 project modules.
+'SumnerLocal.ThreeArmBounds.Adjacent.allocate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Adjacent.hall_of_limits' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Adjacent.at_arc' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Adjacent.labelled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Adjacent.First.on_marked_arc' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Adjacent.First.first_residual' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Adjacent.First.second_residual' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 7 declarations.
+Kernel replay succeeded for 1563 declarations in the round-39 dependency closure.
+Compiler-only auxiliaries excluded: 269. No checked declaration depends on them.
+Both labelled Lean trees match exactly the first two of 15 census residuals.
