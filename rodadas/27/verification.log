@@ -1,0 +1,78 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.RootDegrees.degree_total' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.one_flip' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.pack' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.forget' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.necessary' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.outside_six' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.counterexample16' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.high' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.fill_frame' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.rich_marks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.marked_arm' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.OutLeaf.exact_marks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.Bridge.order' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.Bridge.forget_mark' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.Bridge.common_root' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.Bridge.attach' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.Bridge.marked_bridge' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.Bridge.sumner_bridge' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Paired.arm_order' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Paired.arm_marks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Paired.with_remainder' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Paired.order' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Paired.marked_pair' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Paired.two_arms' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Paired.twentytwo_in_thirtyfour' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for all 25 targets.
+Kernel replay succeeded (1183 declarations across rounds 9, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 and 27).
+Reversed leaf: explicit 16-vertex/six-mark obstruction; 400400 seven-mark sets over 35 hosts checked.
+5242880 six-vertex host/orientation/mark configurations for two rooted edges checked.
+1500 whole-tree embeddings with a marked bridge endpoint checked.
