@@ -1,0 +1,25 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 7 project modules.
+'SumnerLocal.ThreeArmBounds.TwoParents.allocate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.TwoParents.extend' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.TwoParents.reserve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.TwoParents.grow_from' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.TwoParents.select_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.TwoParents.same_direction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.TwoParents.two_at_arc' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.OrderThirteen.part_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.OrderThirteen.labelled_arrows' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.OrderThirteen.first_in_24' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.OrderThirteen.inverse_in_24' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.TwoParents.by_degree_window' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MoreThirteen.case02' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MoreThirteen.case03' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MoreThirteen.case04' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MoreThirteen.case06' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 16 declarations.
+Kernel replay succeeded for 1865 declarations in the round-45 dependency closure.
+Compiler-only auxiliaries excluded: 527. No checked declaration depends on them.
+The first residual, the reversed original labels and the four-node component agree with the census.
+Four further labelled applications and arc-reversal maps reconstructed.
