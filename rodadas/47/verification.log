@@ -1,0 +1,20 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 4 project modules.
+'SumnerLocal.ThreeArmBounds.StarPacking.two_high' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.StarPacking.anchors' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.StarPacking.marked_star_sink' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.StarPacking.Arms.budget' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.StarPacking.family' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.StarPacking.family_reversed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.StarPacking.LastThirteen.bijective' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.StarPacking.LastThirteen.edges7' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.StarPacking.LastThirteen.edges8' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.StarPacking.LastThirteen.case7_in_24' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.StarPacking.LastThirteen.case8_in_24' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 11 declarations.
+Kernel replay succeeded for 1627 declarations in the round-47 dependency closure.
+Compiler-only auxiliaries excluded: 207. No checked declaration depends on them.
