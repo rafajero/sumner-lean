@@ -1,0 +1,15 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 1 project modules.
+'SumnerLocal.ThreeArmBounds.LeafStep.MixedAtZero.forest_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.LeafStep.MixedAtZero.preserved' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.LeafStep.MixedAtZero.both_positive' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.LeafStep.MixedAtZero.one_opposite' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 4 declarations.
+Kernel replay succeeded for 2371 declarations in the round-50 dependency closure.
+Compiler-only auxiliaries excluded: 1202. No checked declaration depends on them.
