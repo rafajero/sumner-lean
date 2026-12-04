@@ -1,0 +1,9 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 2 project modules.
+'SumnerLocal.ThreeArmBounds.StarPacking.regular_of_cap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.StarPacking.choose_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.StarPacking.star_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.StarPacking.pair_in_nine' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 4 declarations.
+Kernel replay succeeded for 1464 declarations in the round-46 dependency closure.
+Compiler-only auxiliaries excluded: 62. No checked declaration depends on them.
