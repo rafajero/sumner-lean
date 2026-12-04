@@ -1,0 +1,13 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+All affected modules compiled with -DwarningAsError=true.
+'SumnerLocal.ThreeArmBounds.Pivot.LeafCertificates.pure_uniform' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafCertificates.tail' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PureSites.site_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PureSites.all_tails' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 4 declarations.
+Kernel replay succeeded for 19155 declarations in the round-57 increment above the checked imports.
+Compiler-only auxiliaries excluded: 29345. No checked declaration depends on them.
+Generated-source and table check passed.
+994 labelled pure pivots; 65 Lean certificate modules
