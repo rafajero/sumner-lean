@@ -1,0 +1,31 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 6 project modules.
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.PortOrder.policy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.PortOrder.labelled' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.PortOrder.pool_card' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.PortOrder.crossing_floor' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.PortOrder.by_crossing' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.PortOrder.actual_tables' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.PortOrder.on_balanced_arc' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.PortOrder.balanced' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.PortSmall.certified' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PortPilot.marked' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PortPilot.pilot' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 11 declarations.
+Kernel replay succeeded for 2866 declarations in the round-52 dependency closure.
+Compiler-only auxiliaries excluded: 1328. No checked declaration depends on them.
+15 overlap tables; pivot 0 8 ports (1, 2, 0, 3) sizes and proved budgets ((1, 1), (7, 11), (5, 7), (1, 1)) single pivots (1, 2, 3, 6)
