@@ -1,0 +1,65 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.fits_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.upstream' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.stretch_first' depends on axioms: [Classical.choice,
+ propext,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.stretch_last' depends on axioms: [Classical.choice,
+ propext,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.stretch_inside' depends on axioms: [Classical.choice,
+ propext,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.step_cases' depends on axioms: [Classical.choice,
+ propext,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.ten_slots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.lift_walk' depends on axioms: [Classical.choice,
+ propext,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.high' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.anchor_long' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.spanning_skeleton' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.marked_arm' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.necessary_marks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.exact_candidates' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.tree_order' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.mixed_sizes' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.whole_tree' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.MixedBrooms.Attachment.Turn.Labels.Adaptive.Leafy.Mixed.SecondSite.Interior.Long.twentythree_in_thirtyone' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for all 20 targets.
+Kernel replay succeeded (1107 declarations across rounds 9, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 and 26).
+108 median ordered suffixes; 56623104 compressed endpoint configurations checked.
+864 marked arm embeddings and 288 full tree embeddings independently checked.
