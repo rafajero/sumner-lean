@@ -1,0 +1,22 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+All affected modules compiled with -DwarningAsError=true.
+'SumnerLocal.ThreeArmBounds.Pivot.MixedBranch.grow' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MixedBranch.reverse_add' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.CatalogMixed.all_mixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.AllSeventy.one_site_per_seed' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.AllSeventy.all_seed_families' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 5 declarations.
+Kernel replay succeeded for 3599 declarations in the round-60 increment above the checked imports.
+Compiler-only auxiliaries excluded: 4842. No checked declaration depends on them.
+Generated-source and table check passed.
+96 mixed-pivot rows
+c16-028385236 0 1 32 finite certificate
+c16-329254970 0 1 32 finite certificate
+c16-329254970 0 2 34 finite certificate
+Independent catalogue readback passed.
+70 original labelled seeds; 994 pure sites; 186 small counts; 111 fully closed sites in the small-count batch;
+28 two-pivot pairs; 96 mixed sites preserving nontrivial branches.
