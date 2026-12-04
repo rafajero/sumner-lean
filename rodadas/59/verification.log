@@ -1,0 +1,13 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+All affected modules compiled with -DwarningAsError=true.
+'SumnerLocal.ThreeArmBounds.LeafTransfer.two_pivots' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.LeafTransfer.surviving_component' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.CatalogPairs.all_pairs' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.CatalogPairs.pair224619413v1x0' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 4 declarations.
+Kernel replay succeeded for 1136 declarations in the round-59 increment above the checked imports.
+Compiler-only auxiliaries excluded: 1209. No checked declaration depends on them.
+Generated-source and table check passed.
+28 two-pivot certificates
