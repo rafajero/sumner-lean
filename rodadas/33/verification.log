@@ -1,0 +1,29 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 87 project modules.
+'SumnerLocal.ThreeArmBounds.SubdividedStar.from_pools' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SubdividedStar.swap' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.SubdividedStar.two_saved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SubdividedStar.order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SubdividedStar.labelled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SubdividedStar.at_two_less' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SubdividedStar.uniform_exact' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SubdividedStar.seven_in_ten' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SinkExtension.order' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.SinkExtension.at_sink' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SinkExtension.universal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SinkExtension.arborescence' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Order.with_savings' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.FourCaterpillars.inward_in_eight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.FourCaterpillars.outward_in_nine' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.FourCaterpillars.pattern_eighteen' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.FourCaterpillars.all_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 17 declarations.
+Kernel replay succeeded for 1752 declarations in the round-33 dependency closure.
+Compiler-only auxiliaries excluded: 149. No checked declaration depends on them.
+Lean matched all five labelled examples against the prior CSV.
+Connected four-vertex hearts: all four. Three-vertex hearts: rows 2 and 3.
+n=11, 235 underlying shapes, 108968 oriented classes overall, 31886 with at least seven nonleaves, 0 outside.
+n=12, 551 underlying shapes, 492180 oriented classes overall, 246908 with at least seven nonleaves, 0 outside.
+Targeted census and all published witnesses reproduced.
