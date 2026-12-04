@@ -1,0 +1,19 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 4 project modules.
+'SumnerLocal.ThreeArmBounds.LeafStep.with_reserve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.LeafStep.labelled' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.LeafStep.free_neighbor' does not depend on any axioms
+'SumnerLocal.ThreeArmBounds.LeafStep.repeat_at_sink' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.LeafStep.Iterated.any_number' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafTrials.original_in_30' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafTrials.extensions16' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafTrials.extensions17' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.LeafStep.same_seed' does not depend on any axioms
+'SumnerLocal.ThreeArmBounds.LeafStep.next_labels' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.LeafStep.next_edges' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.LeafStep.neighbor_at_17' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.LeafStep.neighbor_at_18' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 13 declarations.
+Kernel replay succeeded for 2345 declarations in the round-48 dependency closure.
+Compiler-only auxiliaries excluded: 1181. No checked declaration depends on them.
+Labelled extensions Counter({17: 34, 16: 32}) certificates Counter({(17, 'five deferred leaves'): 33, (16, 'five deferred leaves'): 31, (16, 'degree window'): 1, (17, 'degree window'): 1})
