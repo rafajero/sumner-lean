@@ -1,0 +1,3 @@
+{'pivot': 1855, 'uncovered': 16, 'deferred': 64, 'spine': 4, 'shared': 2264563}
+Counter({'outside': 10, 'adjacent': 6}) outside after caterpillar recognition: 8
+10 complete tournaments, 276 arcs per tournament, all pivot deficits and exact Hall unions verified.
