@@ -1,0 +1,16 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 3 project modules.
+'SumnerLocal.ThreeArmBounds.AlternatingSpine.order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AlternatingSpine.flip' depends on axioms: [propext]
+'SumnerLocal.ThreeArmBounds.AlternatingSpine.sinkRule' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AlternatingSpine.sourceRule' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AlternatingSpine.at_sumner' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AlternatingSpine.sumner_by_order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AlternatingSpine.census03_labels' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.AlternatingSpine.census03_edges' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.AlternatingSpine.census03_from_family' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 9 declarations.
+Kernel replay succeeded for 2331 declarations in the round-42 dependency closure.
+Compiler-only auxiliaries excluded: 978. No checked declaration depends on them.
