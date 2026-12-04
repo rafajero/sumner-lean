@@ -1,0 +1,7 @@
+import Sumner_PositiveSubdivided
+set_option linter.hashCommand false
+
+#print axioms SumnerLocal.ThreeArmBounds.SubdividedStar.triangle_at_max
+#print axioms SumnerLocal.ThreeArmBounds.SubdividedStar.positive_sides
+#print axioms SumnerLocal.ThreeArmBounds.SubdividedStar.at_two_n_minus_five
+#print axioms SumnerLocal.ThreeArmBounds.SubdividedStar.near_equal

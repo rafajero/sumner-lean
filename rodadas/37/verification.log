@@ -1,0 +1,11 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 1 project modules.
+'SumnerLocal.ThreeArmBounds.SubdividedStar.triangle_at_max' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SubdividedStar.positive_sides' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SubdividedStar.at_two_n_minus_five' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.SubdividedStar.near_equal' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 4 declarations.
+Kernel replay succeeded for 1517 declarations in the round-37 dependency closure.
+Compiler-only auxiliaries excluded: 70. No checked declaration depends on them.
