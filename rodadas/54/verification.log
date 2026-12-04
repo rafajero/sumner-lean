@@ -1,0 +1,53 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Sumner_PilotChildren01
+Sumner_PilotChildren02
+Sumner_PilotChildren03
+Sumner_PilotChildren04
+Sumner_PilotChildren05
+Sumner_PilotChildren06
+Sumner_PilotChildren07
+Sumner_PilotChildren08
+Sumner_PilotChildren09
+Sumner_PilotChildren10
+Sumner_PilotChildren11
+Sumner_PilotChildren12
+Sumner_PilotChildren13
+Sumner_PilotChildren14
+Sumner_PilotChildren15
+Sumner_PilotChildren16
+Sumner_PilotChildren17
+Sumner_PilotChildren18
+Sumner_PilotChildren19
+Sumner_PilotChildren20
+Sumner_PilotChildren21
+Sumner_PilotChildren22
+Sumner_PilotChildren23
+Sumner_PilotChildren24
+Sumner_PilotChildren25
+Sumner_PilotChildren26
+Sumner_PilotChildren27
+Sumner_PilotChildren28
+Sumner_PilotChildren29
+Sumner_PilotChildrenAll
+All affected modules compiled with -DwarningAsError=true.
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.all_children' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case0In' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case0Out' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case1In' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case1Out' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case2In' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case2Out' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case3In' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case3Out' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case6In' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case6Out' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case7In' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case7Out' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case15In' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PilotChildren.case15Out' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 15 declarations.
+Kernel replay succeeded for 13284 declarations in the round-54 dependency closure.
+Compiler-only auxiliaries excluded: 16762. No checked declaration depends on them.
+Certificate regeneration matched byte for byte.
+32 labelled extensions, 14 oriented isomorphism classes at host order 32.
+Independent directed color refinement distinguishes all 14 representatives.
