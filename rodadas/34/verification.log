@@ -1,0 +1,9 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 1 project modules.
+'SumnerLocal.ThreeArmBounds.ForestBudget.pack' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.ForestBudget.transport' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.ForestBudget.common_sink' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.ForestBudget.zero_reserve' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 4 declarations.
+Kernel replay succeeded for 1415 declarations in the round-34 dependency closure.
+Compiler-only auxiliaries excluded: 57. No checked declaration depends on them.
