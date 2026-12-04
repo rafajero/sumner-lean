@@ -1,0 +1,46 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+All 82 affected proof modules compiled with -DwarningAsError=true.
+'SumnerLocal.ThreeArmBounds.Pivot.PendantPivot.few_predecessors' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantPivot.at_counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantPivot.all_counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantPivot.from_smaller' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantPivot.through_base' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantPivot.labelled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantCases.original_labels' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantCases.six_strong' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantCases.all_sites' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantCases.cores_free' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantCases.at_margin' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantCases.outside_positive' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantFamilies.same_sites' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantFamilies.all_counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantFamilies.strong' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantFamilies.outside_uniform' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantFamilies.outside_counts' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.PendantFamilies.sharp_except_five' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 18 declarations.
+Kernel replay succeeded for 13507 declarations in the round-61 increment above the checked imports.
+Compiler-only auxiliaries excluded: 22017, including 39 unsafe eager lambda lifts and 46 runtime specializations. No checked declaration depends on them.
+6 original sites; 420 outside trees; 529 pendant-side sites on 302 outside trees
+57 matching sites on 38 outside trees; all original arcs and labels agree
+Outside margins: [(0, 41), (1, 5), (2, 7), (3, 4)]
+Degree criterion alone with 2n-3 on the whole quadrant: 41 sites on 23 trees
+Degree criterion alone with 2n-2 on the whole quadrant: 46 sites on 27 trees
+Outside with 2n-2 for every r>=0 and t>=1: 57 sites on 38 trees
+Finite pairs below the stronger degree margin: 35 labelled certificates: 33
+Final 2n-3 for all r,t>=0: 55 outside sites on 36 outside trees
+Final 2n-2 for all r,t>=0: 57 outside sites on 38 outside trees
+Pairs still above 2n-3: [(('c16-029982737', 0, 1), 0, 0), (('c16-029982737', 0, 1), 1, 0), (('c16-029982737', 0, 1), 2, 0), (('c16-226798825', 0, 1), 0, 0), (('c16-226798825', 0, 1), 1, 0)]
+original locations 6 outside screened/eligible trees/eligible sites (420, 302, 529) matching locations 57 on trees 38
