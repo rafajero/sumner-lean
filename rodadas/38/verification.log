@@ -1,0 +1,5 @@
+n=11: 77082 classes; shared=76959, single=99, union-only=24, outside=0.
+n=12: 245272 classes; shared=244733, single=348, union-only=176, outside=15.
+shallow_census.csv 63191f0aa834b104fb95ab3299ca9bb83b0aa060d5a8167ae1d23ab5e12ac5c3
+shallow_witnesses.csv 7e91115ac016c18a9f51a8c8276e62901dd9cb4abd5054c1ae90daa62962c23a
+Explicit 22-vertex tournaments avoiding all old pivot-degree tests: {'15+7': 1, 'dual': 1, 'near-regular': 13}
