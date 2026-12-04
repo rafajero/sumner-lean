@@ -1,0 +1,9 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 1 project modules.
+'SumnerLocal.ThreeArmBounds.Deferred.grow_on' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Deferred.signed_at' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Deferred.leaves' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Deferred.extremes' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 4 declarations.
+Kernel replay succeeded for 1575 declarations in the round-40 dependency closure.
+Compiler-only auxiliaries excluded: 66. No checked declaration depends on them.
