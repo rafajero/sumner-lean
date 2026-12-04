@@ -1,0 +1,56 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.ThreeArmBounds.Plan.fromParent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.head_info' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.part_child' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Plan.unary_tips' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.path_tips' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Plan.embed_packets' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Padding.siblings' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Padding.permutable' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Padding.embed_original' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Padding.internal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Padding.tip_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Padding.fits_sumner_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Padding.at_sumner' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.sameVertices' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.paths_sumner' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Plan.fork_tips' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.one_capacity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.one_budget_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.one_fork_sumner' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Rooting.arcs_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Rooting.paths_on' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Rooting.by_reversal' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.DoubleStar.upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.paley_law' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.DoubleStar.three_slots' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.seven_fails' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.exact_eight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.labelled_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.exact_labelled' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 30 declarations.
+Kernel replay succeeded for 1545 declarations in the round-30 dependency closure.
+Compiler-only auxiliaries excluded: 75. No checked declaration depends on them.
+n,total,paths,one_additional,more_additional,outside
+1,1,1,0,0,0
+2,1,1,0,0,0
+3,3,3,0,0,0
+4,8,8,0,0,0
+5,27,27,0,0,0
+6,91,90,0,0,1
+7,350,340,6,0,4
+8,1376,1301,64,0,11
+9,5743,5262,451,0,30
+Paley(7): 5,040 injections tested; 0 copies of the first exception.
+First outside: order 6, 1 classes
+  arcs ((0, 1), (0, 2), (0, 3), (4, 1), (5, 1)) candidates (root,dual,extra,forward tails) [(0, False, 1, 1), (4, False, 1, 2), (5, False, 1, 2), (1, True, 1, 1), (2, True, 1, 2), (3, True, 1, 2)]
+First one: order 7, 6 classes
+  arcs ((0, 1), (0, 2), (0, 3), (4, 0), (5, 1), (6, 1)) candidates (root,dual,extra,forward tails) [(4, False, 1, 2), (5, False, 1, 2), (6, False, 1, 2), (1, True, 1, 2), (2, True, 1, 3), (3, True, 1, 3)]
+  arcs ((0, 1), (0, 2), (0, 3), (1, 4), (5, 1), (6, 1)) candidates (root,dual,extra,forward tails) [(0, False, 1, 2), (5, False, 1, 3), (6, False, 1, 3), (2, True, 1, 2), (3, True, 1, 2), (4, True, 1, 2)]
+  arcs ((0, 1), (0, 2), (0, 3), (1, 4), (5, 2), (6, 2)) candidates (root,dual,extra,forward tails) [(0, False, 1, 2), (5, False, 1, 3), (6, False, 1, 3), (2, True, 1, 1), (3, True, 1, 2), (4, True, 1, 3)]
+  arcs ((0, 1), (0, 2), (0, 3), (4, 1), (5, 1), (6, 2)) candidates (root,dual,extra,forward tails) [(0, False, 1, 1), (4, False, 1, 2), (5, False, 1, 2), (6, False, 1, 2), (1, True, 1, 2), (2, True, 1, 2), (3, True, 1, 3)]
