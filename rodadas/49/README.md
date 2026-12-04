@@ -1,0 +1,15 @@
+# Rodada 49 · As 32 extensões da árvore de Mat tratada por quase regularidade
+
+O alvo é a conjectura de Sumner para cada ordem $n\ge2$ e toda árvore orientada de ordem $n$. O teorema Lean `Pivot.NearLeaf.all_children` prova a cota de 32 para toda árvore obtida de `c16-017050511` acrescentando uma única folha. São 16 vértices de ligação, duas direções e 18 representantes após aplicar simetrias da árvore inicial. Cada conclusão vale em qualquer torneio de ordem pelo menos 32. [Enunciado formal](Sumner_NearAll.lean) · [As 32 escolhas](extensions.csv)
+
+Mat atribui ao caso de ordem 16 um certificado de quase regularidade. Usamos as 15 setas originais do registro. O material suplementar identifica o arquivo `work/round9-n16/final/proofs.jsonl` pelo SHA-256 `af993c0ae0541227762a835ced0b332d875709715a5a3fdca5c09a84374afb2d`. O resultado desta rodada trata as extensões rotuladas de ordem 17. [Registro de origem](seed.json) · [Artigo e material de Mat](https://doi.org/10.5281/zenodo.24663659)
+
+**Prova.** Primeiro testamos os pivôs da árvore que garantem uma cópia inteira sempre que o grau de saída de algum vértice do torneio satisfaz os limites do pivô. Se nenhum serve, os graus de saída do torneio inteiro ficam entre dois limites explícitos. Quando o limite superior é 17, pelo menos oito dos 32 vértices têm grau de saída pelo menos 16. De fato, a soma dos graus é 496 e, se só sete atingissem 16, a soma seria no máximo $7\cdot17+25\cdot15=494$. Quando o limite superior é 16, pelo menos 16 vértices atingem 16. Colocamos primeiro uma subárvore nesses vértices, depois acrescentamos os demais rótulos em uma ordem certificada. A cada passo descontamos vizinhos já usados que poderiam ter a direção necessária. Para a seta $1\to16$ exigimos ainda grau pelo menos 12 para a imagem do rótulo 1. [Contagem e imersão em Lean](Sumner_ScoreSeed.lean) · [Certificados dos representantes](Sumner_NearChildren.lean)
+
+A busca em Python propõe as ordens de colocação e os limites. O Lean confere cada desigualdade, a injetividade das mudanças de rótulo e a preservação das setas. Reaproveitamos os certificados de florestas e pivôs do projeto, a soma dos graus de um torneio e as operações de conjuntos finitos da Mathlib. O teste de adiar folhas em um único pai, da rodada 48, deixou extensões em aberto e motivou o controle de graus em vários rótulos. Um próximo teste é se o mesmo critério cobre as extensões por duas folhas com pais diferentes. [Gerador](make_near.py) · [Critério anterior](../48/Sumner_RepeatLeaf.lean)
+
+Para reproduzir a partir de `rodadas/09`, execute `python3 ../49/make_near.py --check` e `lake env python3 ../34/verify.py ../49`. [Log de verificação](verification.log)
+
+**Validação em Lean 4.8.0.** A auditoria de 6 declarações encontrou somente os axiomas padrão. O núcleo revalidou 2.684 declarações da cadeia de dependências.
+
+Registro no Left to Solve como [nota pública 1255486](https://lefttosolve.com/api/desk/board?problem=SumnerUniversalTournamentConjecture.sumner_conjecture&since=1255485).

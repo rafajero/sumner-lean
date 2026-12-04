@@ -1,0 +1,12 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 4 project modules.
+'SumnerLocal.ThreeArmBounds.ScoreSeed.few' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.ScoreSeed.by_scores' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.ScoreSeed.start' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.ScoreSeed.advance' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.ScoreSeed.run' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.NearLeaf.all_children' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 6 declarations.
+Kernel replay succeeded for 2684 declarations in the round-49 dependency closure.
+Compiler-only auxiliaries excluded: 1612. No checked declaration depends on them.
+32 labelled placements, 18 rooted representatives; all certified at order 32.
