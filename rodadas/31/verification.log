@@ -1,0 +1,58 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 82 project modules.
+'SumnerLocal.ThreeArmBounds.DoubleStar.balanced' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.DoubleStar.swap' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.DoubleStar.sumner_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.two_saved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.Unequal.order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.Unequal.labelled_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.Unequal.at_sumner' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.Unequal.at_two_less' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.Unequal.two_three_in_ten' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.Unequal.necessary' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.Unequal.one_side_exact' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.DoubleStar.Unequal.uniform_exact' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Padding.splitFiber' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Padding.capacity_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.Padding.demand_le_extra' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.root_demand' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.assigned_slots' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.fork_capacity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.fork_extra_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.feasible_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.multiple_forks_sumner' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.demand_at_one_component' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.two_forks_in_one' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.SignedTree.demand_by_degree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Plan.terminal_excess' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Rooting.multiple_forks_on' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Rooting.demand_eq_input' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Rooting.supports_eq_input' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Rooting.at_sumner_by_degrees' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.ForkExample.input_counts' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.ForkExample.in_twenty_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 31 declarations.
+Kernel replay succeeded for 1632 declarations in the round-31 dependency closure.
+Compiler-only auxiliaries excluded: 112. No checked declaration depends on them.
+Both seven-vertex orientations miss the separate-component budget at every admissible root.
+Thirteen-vertex witness: 26 root/orientation choices, 10 source roots,
+0 accepted by paths or one fork, 1 by the general criterion.
+root  dual  extra  forward parents
+   0     0      2                5
+   2     0      2                4
+   5     0      3                4
+   6     0      2                4
+   7     0      2                4
+   8     1      2                4
+   9     1      2                4
+  10     1      2                4
+  11     1      2                4
+  12     1      2                4
