@@ -1,0 +1,11 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 3 project modules.
+'SumnerLocal.ThreeArmBounds.FourWings.order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.FourWings.outward' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.FourWings.high_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.FourWings.at_sumner' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.FourWings.sumner_by_order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.FourWings.previous_edges' depends on axioms: [Quot.sound, propext]
+Axiom audit passed for 6 declarations.
+Kernel replay succeeded for 1721 declarations in the round-43 dependency closure.
+Compiler-only auxiliaries excluded: 149. No checked declaration depends on them.
