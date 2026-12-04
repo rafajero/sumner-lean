@@ -1,0 +1,20 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 2 project modules.
+'SumnerLocal.ThreeArmBounds.Deferred.twelve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case03' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case04' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case05' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case06' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case07' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case08' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case09' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case10' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case11' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case12' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case13' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case14' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.DeferredCases.case15' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 14 declarations.
+Kernel replay succeeded for 2241 declarations in the round-41 dependency closure.
+Compiler-only auxiliaries excluded: 907. No checked declaration depends on them.
+Reconstructed 13 labelled trees, two pivot rules and three deferred leaves for each.
