@@ -1,0 +1,19 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 3 project modules.
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.pack' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.at_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.crossing' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.two_steps' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.two_forests' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.MatCase.any_number' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.MatCase.original_in_30' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.AdaptiveReserve.MatCase.extension_in_32' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 8 declarations.
+Kernel replay succeeded for 1785 declarations in the round-51 dependency closure.
+Compiler-only auxiliaries excluded: 231. No checked declaration depends on them.

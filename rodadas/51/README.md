@@ -1,0 +1,17 @@
+# Rodada 51 · Reservas adaptativas em dois pivôs
+
+O alvo geral de Sumner é a cota $2n-2$ para toda árvore orientada de ordem $n\ge2$. Formalizamos um critério para dois pivôs adjacentes e o aplicamos a uma das 499 árvores que Mat agrupa sob esse método. O arquivo de certificados contém 492 registros `adaptive-packing` e sete `augmented-adaptive-packing`. O teorema da família mantém os 16 rótulos de `c16-223998902` e permite acrescentar qualquer quantidade de folhas dirigidas ao vértice 9. [Registro de origem](seed.json) · [Artigo e material de Mat](https://doi.org/10.5281/zenodo.24663659)
+
+**O lema geral.** Para uma seta fixa $x\to y$, cada ramo tem uma vizinhança permitida, um número de vértices e uma cota que garante a imersão do ramo. Em cada etapa a política escolhe um ramo e um conjunto de vértices livres suficiente para essa cota. Para cada imagem possível com a cardinalidade real do ramo, o certificado deve fornecer uma continuação. A próxima escolha pode depender dos vértices efetivamente ocupados. O Lean prova que as imersões resultantes são disjuntas e que as ligações com os dois pivôs preservam as direções prescritas. Reaproveitamos as quatro vizinhanças da rodada 39 e operações sobre conjuntos finitos da Mathlib. [Critério adaptativo](Sumner_AdaptiveReserve.lean) · [Rodada 39](../39/Sumner_AdjacentHall.lean)
+
+**Escolha dos pivôs.** Todo torneio de ordem $2m$, com $m\ge1$, admite uma seta $x\to y$ com pelo menos $m$ sucessores de $x$ e $m$ predecessores de $y$. Se nenhuma seta servir, escolha por média um vértice $a$ com pelo menos $m$ sucessores e um vértice $b$ com pelo menos $m$ predecessores. Cada sucessor de $a$ também tem pelo menos $m$ sucessores e recebe uma seta de $b$. Isso força $d^+(a)\le d^+(b)\le m-1$. [Prova e critério para dois ramos](Sumner_CrossingPivots.lean)
+
+**Aplicação.** Usamos a seta $0\to9$ indicada no certificado de Mat. Nos sucessores de 0 colocamos a estrela de centro 2 e sete folhas, incluindo o rótulo 1, que também recebe a seta $0\to1$. A estrela precisa de 14 vagas e ocupa oito. Nos predecessores de 9 colocamos os seis rótulos de 10 a 15 e as $r$ novas folhas. Em um torneio de ordem $30+2r$, cada uma das duas vizinhanças tem pelo menos $14+r$ vértices após excluir o outro pivô. Mesmo que se sobreponham por completo, depois da estrela sobram pelo menos $6+r$ vagas na segunda. A prova vale para todo $r\ge0$. Em particular, recupera a árvore original em qualquer torneio de ordem pelo menos 30 e a extensão $16\to9$ em qualquer torneio de ordem pelo menos 32. [Família rotulada e corolários em Lean](Sumner_MatAdaptive.lean)
+
+Conferimos os rótulos, as direções, o pivô e as exigências $(8,14)$ e $(6,6)$ no registro suplementar de Mat. A prova original seleciona graus de saída 15 e 14 no caso restante. Nosso lema encontra diretamente o par de pivôs suficiente em qualquer torneio par. Para medir o alcance da formalização, o próximo alvo é `c16-028385219`, que exige alocar vértices nas quatro vizinhanças dos dois pivôs.
+
+Para reproduzir a partir de `rodadas/09`, execute `lake env python3 ../34/verify.py ../51`. [Log de verificação](verification.log)
+
+**Validação em Lean 4.8.0.** A auditoria de 8 declarações encontrou somente os axiomas padrão. O núcleo revalidou 1.785 declarações da cadeia de dependências.
+
+Registro no Left to Solve como [nota pública 1255886](https://lefttosolve.com/api/desk/board?problem=SumnerUniversalTournamentConjecture.sumner_conjecture&since=1255885).
