@@ -1,0 +1,13 @@
+Compiled 3 round-64 proof modules from source with the pinned Lean toolchain and warnings as errors.
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.ThreeArmBounds.Pivot.TwinArm.orient_twins' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.TwinArm.growth' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.TwinArm.labelled' depends on axioms: [Quot.sound, propext, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.TwinSites.same_sites' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.TwinSites.at_cost' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.TwinSites.ordinary' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.TwinSites.strong' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 7 declarations.
+Kernel replay accepted 7 declarations for Sumner_TwinArm over its direct imports.
+Kernel replay accepted 140 declarations for Sumner_TwinSites over its direct imports.
+The labelled leaf choices and transposition certificate source were regenerated for all 121 sites. All 1,452 labelled arm choices were checked against their original edges and component orders 1, 2 and 12. Up to isomorphism and global reversal there are 204 arm shapes, all outside the 95 starting shapes, including 122 with a uniformly stronger extension.
