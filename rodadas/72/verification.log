@@ -1,0 +1,114 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 7 project modules.
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.matches_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.delete_from_match' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.delete_bounds' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.retain_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.partial_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Gap.close_board' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.slide' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.no_slide_through_turn' does not depend on any axioms
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.tight_set' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.all_exits_blocked_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.cover_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.common_board' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.realize_exit' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.exists_maximizer' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.maximal_cut' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.many_exits_gain' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.tournaments' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.critical_destinations' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.case_C' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.mixed_initial' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.mixed_13' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.mixed_14' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.blocked_initial' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.blocked_12' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.critical_provisional' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.named_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.deep_initial' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.deep_middle' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.deep_full' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.from_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.anchored_upper' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.single_walk_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.only_distant_pair' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.all_six_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Axiom audit passed for 34 declarations.
+Kernel replay succeeded for 153 declarations in the round-72 modules.
+Compiler-only auxiliaries excluded: 176. No checked declaration depends on them.
+
+python3 rodadas/72/verify_exchange.py
+constructed 2916 satisfy residual filters 1943 compatible destinations tested 4212
+critical_all_blocked 344 first example (False, False, [12], [12], 5, 6, {12: 5})
+critical_all_win 316 first example (True, False, [12, 14, 16], [12], 6, 7, {12: 7})
+critical_mixed 68 first example (True, True, [12, 13, 14, 16], [14, 16], 6, 7, {14: 6, 16: 7})
+gain_for_every_destination 1032 first example (False, False, [12, 16], [16], 5, 7, {16: 6})
+no_destination 127 first example (False, False, [12], [], 5, 6, {})
+no_provisional_gain 56 first example (False, True, [14], [14], 5, 5, {14: 4})
+C: old, provisional, fixed-site score histogram 5 7 [(7, 12)]
+critical case: old 6, provisional 7, destination 13 -> 7, destination 14 -> 6
+blocked case: old 5, provisional 6, unique destination 12 -> 5
+single-move component, initial image of 0 -> rank {0: 5, 10: 5, 11: 5, 12: 4}
+all two-label changes from identity (i,j,rank) -> count [((7, 8, 6), 6), ((7, 9, 5), 1)]
+gain sequence 5 6 7
+All three Lean adjacency tables and the full witness agree with the Python construction.
