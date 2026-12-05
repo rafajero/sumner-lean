@@ -1,0 +1,34 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 5 project modules.
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.fixed_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.missed_size' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.attach_two' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.repair_pool' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.terminal_hall_repair' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.at_sumner_order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.two_parent_repair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Order17.tournaments' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Order17.full_embeddings' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Order17.candidate_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Order17.no_one_parent_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Order17.pinned_tournament' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Order17.b_forced_by_neighbor' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Order17.no_two_parent_embedding' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Order17.pinned_embedding' depends on axioms: [propext, Quot.sound]
+Axiom audit passed for 15 declarations.
+Kernel replay succeeded for 60 declarations in the round-71 modules.
+Compiler-only auxiliaries excluded: 190. No checked declaration depends on them.
+
+python3 rodadas/71/verify17.py
+favourable connected four-sets 29 admissible 0; outdegree range (10, 18) ; A,B [10, 11, 12] [11, 12, 13] ; max leaves by moves [6, 7, 7] ; witness (16, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 17, 18, 11, 12, 14, 15)
+opposite connected four-sets 29 admissible 0; outdegree range (2, 26) ; A,B [10, 11, 12] [10, 11, 12] ; max leaves by moves [5, 5, 7] ; witness (1, 17, 2, 3, 4, 5, 6, 7, 8, 9, 18, 19, 20, 13, 16, 14, 15)
+pinned connected four-sets 29 admissible 0; outdegree range (2, 26) ; max with only 0,1 free 5 ; max with 0,1,2 free by moves [5, 5, 7, 7] ; witness (0, 2, 20, 3, 4, 5, 6, 7, 8, 9, 12, 1, 11, 15, 14, 13, 10)
+Lean tables and all three witness maps agree.
