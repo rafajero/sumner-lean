@@ -1,0 +1,32 @@
+Compiled 82 round-62 proof modules from source with the pinned Lean toolchain and warnings as errors.
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.ThreeArmBounds.Pivot.SingleCatalog.placed' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.SingleCatalog.equal_score' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.SingleCatalog.finite_family' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.SingleBranchCases.pointwise' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.SingleBranchCases.uniform' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.SingleBranchCases.strong' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.SingleBranchCases.site_counts' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 7 declarations.
+Kernel replay accepted 21 declarations for Sumner_SingleCatalog over its direct imports.
+Kernel replay accepted 2 declarations for Sumner_EqualScore over its direct imports.
+Kernel replay accepted 5 declarations for Sumner_SingleBranchCases over its direct imports.
+Mat IDs / labelled sites: 95 / 121
+All 95 identifiers lie outside the round-61 growth catalogue.
+Original 15 arrows, pivot and side verified for each site.
+Distinct branch shapes up to global reversal: 98 unmarked, 102 rooted.
+Ordinary families: 121 strong families: 70
+Distinct Mat IDs with at least one strong family: 58
+Finite points in degree exceptions: 1299 still needing the extra vertex in the certificate: 108
+Pruned indices still costing one for the uniform stronger claim: 1
+Maximum uniform additive cost: 1
+Every reported exception and cost reconciled against the Lean definitions.
+Verified all literal transport maps: 1255 finite corners and 1016 pruned trees.
+Also verified 1827 reused labelled edge-list embeddings.
+original locations 6 outside screened/eligible trees/eligible sites (420, 302, 529) matching locations 57 on trees 38
+Identical files 82 of 82
+All 25,374 original declarations and their proofs match verbatim. The aggregate theorems and both CSV are unchanged.
