@@ -1,0 +1,52 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 2 project modules.
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.additional_sites_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.fixed_parents_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.chain_rank_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.first_placement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.middle_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.restriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.fixed_parents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.all_second_gains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.full_copies' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.preserves_six' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.stages' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.five_leaf_cut' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.available_iff' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.single_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.SecondMove.two_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 15 declarations.
+Kernel replay succeeded for 38 declarations in the round-74 modules.
+Compiler-only auxiliaries excluded: 78. No checked declaration depends on them.
+301378 route/destination pairs, 3095 legal, 2049 with all seven leaves.
+Legal counts by length (ranks 5, 6, 7): [(0, 7, 0), (3, 5, 18), (5, 29, 46), (4, 68, 169), (28, 239, 392), (39, 340, 842), (25, 254, 582)]
+Shortest gains: label route (5, 6), final site 13..31 except 26; 18 choices.
+All six first destinations extend at each of 18 second destinations (108 pairs).
+Full witness preserving the original six leaf assignments: (0, 1, 2, 3, 4, 6, 16, 8, 26, 9, 12, 11, 10, 7, 5, 14, 13)
