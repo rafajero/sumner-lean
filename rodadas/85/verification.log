@@ -1,0 +1,72 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 6 project modules.
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.right0_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.right1_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.right1_sharp' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.right4_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.only_reversed' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.whole_reversal' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.nodes_order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.window_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.diagonal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.test_three' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.incoming_side' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.SmallPruned.baseZero28' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.Pruned.leftPiece_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.Pruned.before_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.Pruned.after_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.Pruned.outgoing_side' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.Pruned.independent_counts' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.completion_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.free_subset_opposite' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.gain_of_two_images' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.gain_of_releases' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.diversity_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.robust_reverse' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.gain_of_overlap_cut' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.disjoint_entries' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.forced_cut' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.Example.initial_blocked' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.Example.intersection' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.Example.from_cut' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round85.LastLeaf.Example.original_from_cut' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 30 declarations.
+Kernel replay succeeded for 723 declarations in the round-85 modules.
+Compiler-only auxiliaries excluded: 1329. No checked declaration depends on them.
+Base tree: exactly 3->4 was replaced by 4->3.
+Window arithmetic cross-checked on 961 pairs. Unbounded parameters are proved in Lean.
+R82: occupied intersection {8,9}. Original copy blocked. Last-leaf positions after deleting 9: [0, 1, 3, 5, 10, 11]
