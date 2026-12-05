@@ -1,0 +1,103 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 6 project modules.
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CycleCriterion.OneSite.transposition_labels' depends on axioms: [Quot.sound,
+ Classical.choice,
+ propext]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CycleCriterion.OneSite.cycle_budget' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CycleCriterion.OneSite.at_most_one_of_four' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.arcs_exact' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.leaf_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.original_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.rigid_core' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.all_destinations' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.old_mem' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.initial_rank' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.only_deficient_set' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.mobile_profile' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.forced_layout' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.completion_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.twenty_exits' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.one_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.two_cycles_unavoidable' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.useful_mobile' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.dispensable' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.movable_shortlist' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.orientation' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.root_connected' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.tree_acyclic' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.size_profile' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.four_obstruction' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.tournament' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.nonregular' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.cut_of_route' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.robust_cut' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.twin_tournament' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.twin_nonregular' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.twin_robust_cut' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.twin_start_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.same_candidates' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.same_boards' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.no_pinned_copy' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.one_parent_suffices' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 37 declarations.
+Kernel replay succeeded for 122 declarations in the round-77 modules.
+Compiler-only auxiliaries excluded: 234. No checked declaration depends on them.
+11,793,600 labelled pinned injections: 24 legal, 20 complete.
+All 13,800 one-site maps by number of detached cycles: {0: 7475, 1: 5980, 2: 345}.
+Legal one-site maps: {2: 23}. Full one-site maps: {2: 20}. Both cycles are transpositions.
+Rank 7/8. Only deficient tree leaves: 9,10,14,15. Movable origin 4, twenty exits 12..31.
+H3: 26 connected four-sets, no admissible heart; all 32 single-vertex deletions strongly connected.
+Modified host, same labelled leaf rows on all 32 sites. Of 11,793,600 pinned injections, four legal, zero complete.
+Moving parent 0 to 9 suffices and all eight other core labels stay put.
