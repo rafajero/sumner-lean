@@ -1,0 +1,34 @@
+Compiled 8 round-63 proof modules from source with the pinned Lean toolchain and warnings as errors.
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.ThreeArmBounds.Pivot.RootBridge.common_root' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.RootBridge.doubled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.RootBridge.one_branch' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.RootedPairs.all_79' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case0' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case1' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case2' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case3' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case4' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case5' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case6' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case7' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case8' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case9' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case10' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case11' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case12' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case13' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case14' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.MarkedBranches.case15' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 20 declarations.
+Kernel replay accepted 20 declarations for Sumner_MarkedRootLink over its direct imports.
+Kernel replay accepted 374 declarations for Sumner_MarkedCases over its direct imports.
+Kernel replay accepted 342 declarations for Sumner_RootedPairs00 over its direct imports.
+Kernel replay accepted 546 declarations for Sumner_RootedPairs01 over its direct imports.
+Kernel replay accepted 402 declarations for Sumner_RootedPairs02 over its direct imports.
+Kernel replay accepted 693 declarations for Sumner_RootedPairs03 over its direct imports.
+Kernel replay accepted 443 declarations for Sumner_RootedPairs04 over its direct imports.
+Kernel replay accepted 178 declarations for Sumner_RootedPairs over its direct imports.
+Three leaf/branch profiles: 60/121, 18/58 and 1/40 anchored certificates.
+79 certified sites on 54 trees. The selected score escaped the tested single-pivot rules at 75 sites.
+16 separately certified marked examples on seven trees, nine at 2n-3 or better, all using a 14-vertex witness.
