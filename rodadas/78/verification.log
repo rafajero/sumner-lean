@@ -1,0 +1,54 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 7 project modules.
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Blocks.tight_cover' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Blocks.one_block' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Blocks.two_blocks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.MixedParent.partition' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.MixedParent.threshold' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.MixedParent.other_close' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.MixedParent.relocation_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.MixedParent.total_at_sumner' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.MixedParent.full_rank_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.MixedParent.full_relocation_at_sumner' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.MixedParent.reserved_blocks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.MixedParent.exists_reserved' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.ParentMoves.complete_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.ParentMoves.destination_counts' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.ParentMoves.five_site_repair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Axiom audit passed for 15 declarations.
+Kernel replay succeeded for 70 declarations in the round-78 modules.
+Compiler-only auxiliaries excluded: 262. No checked declaration depends on them.
+Four-term formula equals augmenting-path rank on 65,536 small boards.
+Host complete destinations for parents (0,2,6,8): (23, 0, 0, 23)
+Twin complete destinations for parents (0,2,6,8): (3, 20, 0, 23)
+All 184 triples checked, 92 complete. Twin, parent 8: five other leaves match off [12, 13, 14, 15, 16]; internal centers [13, 14].
+Four sites do not force an internal center with two outgoing and one incoming leaf.
