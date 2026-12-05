@@ -1,0 +1,13 @@
+Compiled 2 project modules in this round with the pinned toolchain and warnings treated as errors.
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.ThreeArmBounds.Pivot.ForkExchange.four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkExchange.place' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkExchange.exchange' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSites.labelled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSites.at_cost' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSites.ordinary' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSites.strong' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 7 declarations.
+Kernel replay accepted 19 declarations for Sumner_ForkExchange over its direct imports.
+Kernel replay accepted 28 declarations for Sumner_ForkSites over its direct imports.
+1452 labelled choices, 204 distinct fork shapes, 122 with a strong extension at r>=1, 15 among the original base shapes.
