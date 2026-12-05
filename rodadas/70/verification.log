@@ -1,0 +1,49 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+35 round-70 proof modules compiled with warnings treated as errors.
+The pinned round-62 imports were rebuilt from source where absent from the cache.
+The certificate generator reproduced the source modules and tables for t=0,1,2.
+Short signed cases proved: 106/242, 171/242 and 181/242. Distinct triples: 458/726.
+Forty-one sites have all six short cases. The bridge at site 2 also checks t=3 in both directions.
+
+'SumnerLocal.ThreeArmBounds.Pivot.BranchJoin.borrowed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.BilateralFork.regular_fork' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.BilateralFork.four_saved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.BilateralFork.positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.BilateralFork.all_121' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.BilateralFork.uniform' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.spanning' depends on axioms: [Classical.choice, propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.exchange' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.inherits' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.original_marks' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.order' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.at_cost' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.all_121' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.strong' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.regular_path' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.four_saved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.at_threshold' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.uniform_threshold' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.agree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.strong_at_threshold' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.FourVertexPath.strong_site_count' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ShortWindow.cells_eq' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ShortWindow.batch_leaves' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ShortWindow.counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ShortWindow.distinct' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ShortWindow.verified' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ShortBridge.all_counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 27 declarations.
+Kernel replay succeeded for 132 declarations in the round-70 structural modules.
+Compiler-only auxiliaries excluded: 712. No checked declaration depends on them.
