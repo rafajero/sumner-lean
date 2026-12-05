@@ -1,0 +1,32 @@
+import Sumner_MoveMinimum
+set_option linter.hashCommand false
+
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.ChainWitness.new_options
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.ChainWitness.residual_seven
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.HallTiebreak.tight_before
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.HallTiebreak.largest_subset
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.HallTiebreak.shrink_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.HallTiebreak.trapped_row
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.HallTiebreak.exists_best
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.HallTiebreak.no_new_site
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.PairCensus.full_gives_eight
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.PairCensus.initial_rank
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.PairCensus.three_necessary
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.PairCensus.three_attained
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.PairCensus.one_vacancy_witness
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.PairCensus.old_pair_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.OneParentChain.outside_path
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.OneParentChain.construct
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.OneParentChain.gain_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.PairCensus.cover_sites
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.PairCensus.pool_bound
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.PairCensus.pair_obstruction
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SingleRow.neighbors_mono
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SingleRow.rank_mono
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SingleRow.blank_mem
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SingleRow.incl_write
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SingleRow.blocked_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SingleRow.threshold
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.ThreeMove.host_profile
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.ThreeMove.robust_cut
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.ThreeMove.full_copy
