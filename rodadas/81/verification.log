@@ -1,0 +1,113 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 6 project modules.
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.hall_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.union_tight' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.largest_spec' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.forced_card' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.loss_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.threshold' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.all_blocked' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.parent_site' depends on axioms: [Quot.sound,
+ Classical.choice,
+ propext]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.fixed_site' depends on axioms: [Quot.sound,
+ Classical.choice,
+ propext]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.room_after' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.provisional_row' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.sound' depends on axioms: [Quot.sound,
+ Classical.choice,
+ propext]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.mem_exits' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.by_exit' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.mixed_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.leafless_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.at_global_maximum' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.exit_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.pool_gain' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.pool_gain_of_size' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.host_profile' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.robust_cut' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.full_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.ends_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.four_mobile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.one_mobile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.initial_rank' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.full_gives_eight' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.provisional_eight' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.exact_columns' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.pair_exits' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.rank_after_neighbor' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.necessary_moves' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.minimum_attained' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 34 declarations.
+Kernel replay succeeded for 107 declarations in the round-81 modules.
+Compiler-only auxiliaries excluded: 128. No checked declaration depends on them.
+Single core moves: all 27 nonidentity legal choices fail to reach eight.
+blocked_middle legal pairs, complete pairs, provisional full parent sites (0 then 8): [(298, 230, 22), (33, 20, 21)]
+open_middle legal pairs, complete pairs, provisional full parent sites (0 then 8): [(298, 230, 22), (33, 20, 21)]
+changing_witness legal pairs, complete pairs, provisional full parent sites (0 then 8): [(279, 234, 23), (280, 214, 21)]
+common_witness legal pairs, complete pairs, provisional full parent sites (0 then 8): [(23, 17, 17), (33, 21, 21)]
+seven-site obstruction legal pairs, complete pairs, provisional full parent sites (0 then 8): [(10, 0, 5), (10, 0, 0)]
+All four terminal images movable, legal placements and histogram (210, {7: 74, 6: 104, 5: 32})
+Complete copy with exactly core labels 1 and 2 moved: (0, 2, 12, 3, 4, 5, 6, 7, 8, 10, 9, 13, 29, 15, 11, 1, 14)

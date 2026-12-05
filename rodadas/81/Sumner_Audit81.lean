@@ -1,0 +1,37 @@
+import Sumner_SevenSiteColumns
+set_option linter.hashCommand false
+
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.hall_bound
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.union_tight
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.largest_spec
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.forced_card
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.loss_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.threshold
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.CriticalColumns.all_blocked
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.parent_site
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.fixed_site
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.room_after
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.provisional_row
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.sound
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.mem_exits
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.by_exit
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.mixed_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.leafless_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.at_global_maximum
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.exit_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.pool_gain
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TerminalPair.pool_gain_of_size
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.host_profile
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.robust_cut
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.full_copy
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.ends_inside
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.four_mobile
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.one_mobile
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.initial_rank
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.full_gives_eight
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.provisional_eight
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.exact_columns
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.pair_exits
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.rank_after_neighbor
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.necessary_moves
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.SevenSite.minimum_attained
