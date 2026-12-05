@@ -1,0 +1,45 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 4 project modules.
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.FixedSlot.uses_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.FixedSlot.atLeaf_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.FixedSlot.vacated_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.FixedSlot.remaining_count' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.FixedSlot.saturated_image' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.FixedSlot.tight_pin_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.FixedSlot.flexible_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.OldSite.forced_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.OldSite.repair_iff_rows' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.OldSite.capacity_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.OldSite.common_five' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.OldSite.five_necessary' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Forced17.OldSite.adaptive_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 13 declarations.
+Kernel replay succeeded for 54 declarations in the round-79 modules.
+Compiler-only auxiliaries excluded: 73. No checked declaration depends on them.
+All 15,504 five-site sets x 3 destinations: 46,512 direct matching tests.
+Successful five-site sets for 9, 10, 11: [15288, 15428, 11136]
+Adaptive cutoff checked on all 1,048,576 external subsets by the capacity formula.
