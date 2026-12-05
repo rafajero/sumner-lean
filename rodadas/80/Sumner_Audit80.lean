@@ -1,0 +1,29 @@
+import Sumner_DirectionExamples
+set_option linter.hashCommand false
+
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.split_rank
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.failure_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.extension_failure
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.room_cover
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.opposite_bound
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.deficiency_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.common_of_envelope
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.host_profile
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.robust_cut
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.full_copies
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.in_room
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.legal_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.sound
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.board_at
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.directions_at
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.demands
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.residual_rows
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.score_table
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.find_row
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.exact_scores
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.opposite_examples
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.blocked_middle
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.open_middle
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.all_outgoing
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.no_common
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.shared_pair

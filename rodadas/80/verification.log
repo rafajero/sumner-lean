@@ -1,0 +1,90 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 5 project modules.
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.split_rank' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.failure_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.extension_failure' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.room_cover' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.opposite_bound' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.deficiency_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectedHall.common_of_envelope' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.host_profile' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.robust_cut' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.full_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.in_room' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.legal_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.board_at' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.directions_at' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.demands' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.residual_rows' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.score_table' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.find_row' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.exact_scores' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.opposite_examples' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.blocked_middle' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.open_middle' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.all_outgoing' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.no_common' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.DirectionExamples.shared_pair' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Axiom audit passed for 26 declarations.
+Kernel replay succeeded for 118 declarations in the round-80 modules.
+Compiler-only auxiliaries excluded: 367. No checked declaration depends on them.
+blocked_middle legal and (rank, scores) {0: (7, (8, 7, 25, 23)), 9: (6, (8, 6, 25, 23)), 10: (7, (8, 24, 7, 23)), 11: (7, (8, 7, 25, 23))} intermediates 22 legal intermediates [0, 11] common Hall sets []
+full embedding: (12, 10, 2, 3, 4, 5, 6, 7, 8, 9, 1, 29, 11, 0, 15, 14, 13)
+open_middle legal and (rank, scores) {0: (7, (8, 7, 25, 23)), 9: (6, (8, 6, 25, 23)), 10: (7, (8, 24, 7, 23)), 11: (7, (8, 7, 25, 23)), 15: (8, (8, 23, 11, 23))} intermediates 22 legal intermediates [0, 11, 15] common Hall sets []
+full embedding: (15, 1, 2, 3, 4, 5, 6, 7, 8, 16, 9, 12, 11, 0, 14, 17, 10)
+changing_witness legal and (rank, scores) {0: (7, (8, 7, 25, 23)), 9: (7, (8, 7, 25, 23)), 10: (7, (8, 7, 25, 23))} intermediates 2 legal intermediates [0] common Hall sets []
+full embedding: (12, 10, 2, 3, 4, 5, 6, 7, 8, 9, 0, 29, 11, 1, 15, 14, 13)
+common_witness legal and (rank, scores) {0: (7, (8, 7, 25, 23)), 9: (7, (8, 7, 25, 23)), 10: (7, (8, 7, 25, 23))} intermediates 1 legal intermediates [0] common Hall sets [[0, 1]]
+full embedding: (1, 15, 2, 3, 4, 5, 6, 7, 8, 10, 9, 13, 11, 0, 16, 14, 12)
+R72: 1943 eligible hosts; 38860 legal terminal placements with target <= 7; 7043 directional failures under both global gates, all outgoing.
+R77 original/Twin: every new legal destination succeeds for either terminal parent: [23, 23, 3, 23]
