@@ -1,0 +1,20 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Eight proof modules compiled with warnings treated as errors.
+'SumnerLocal.ThreeArmBounds.Pivot.RootSlack.degree_split' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.RootSlack.RootOptions.card_images' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.RootSlack.family' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.RootSlack.labelled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.RootSlack.reversed' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.RootSlack.without_certificate' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.RootSlackGroup3.site35Proof' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.RootSlack.all_40' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.RootSlack.maximum_threshold' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.RootSlack.uniform' depends on axioms: [propext, Quot.sound, Classical.choice]
+Kernel replay succeeded for 1989 declarations in the round-68 increment.
+Compiler-only auxiliaries excluded: 3225. No checked declaration depends on them.
