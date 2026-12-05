@@ -1,0 +1,63 @@
+Lean 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Formal Conjectures 9097e2f90e66.
+H2 public PR 4703, accepted upstream commit 9742e1cb34d47ed200229ae0897886cbeb49fe33.
+H2 and R1 verified byte-for-byte at this commit via SHA-256.
+Seven R1 declarations, ten H2 declarations, including the full proofs, compiled successfully.
+The public selective preparation script reproduced the checked Lean sources byte-for-byte.
+
+'SumnerRound83.Root29.tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerRound83.Root29.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerRound83.Root29.cost_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerRound83.Root29.embeds29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Rebuilt 6 project modules.
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TwoVacancies.free_after' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TwoVacancies.gain_iff' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TwoWitness.endpoints' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TwoWitness.fixed_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TwoWitness.options' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TwoWitness.seven_and_escape' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.TwoWitness.gain_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Reserve83.covers' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Reserve83.extend' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Reserve83.every_pruned_copy' depends on axioms: [propext,
+ Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.original26' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.first36' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.metrics' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.minimum0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.minimum1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.minimum2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.counts' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.oriented' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.acyclic' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Family83.no_heart_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 23 declarations.
+Kernel replay succeeded for 623 declarations in the round-83 modules.
+Compiler-only auxiliaries excluded: 768. No checked declaration depends on them.
+
+Added pairs: 0 root minima and witnesses (forward/reverse): [(5, [12, 13]), (8, [9, 10, 14, 15])]
+Added pairs: 1 root minima and witnesses (forward/reverse): [(7, [12, 13]), (10, [9, 10, 14, 15, 18])]
+Added pairs: 2 root minima and witnesses (forward/reverse): [(9, [12, 13]), (12, [9, 10, 14, 15, 18, 20])]
+Root 12: directed paths 11-0, 13-6-5-4, 16-8. Cost 5.
+R82: residual rank 7; forced 3,9,10,11; exceptional choices 3,4,29,30,31; final rank 8.
+All 35,960 four-site reserves: {'counterexample copy': 34603, 'only realizable pairs': 167, 'all outside pairs': 1190}
+First reserve in each class: {'counterexample copy': (0, 1, 2, 3), 'only realizable pairs': (0, 1, 3, 4), 'all outside pairs': (0, 2, 3, 4)}
