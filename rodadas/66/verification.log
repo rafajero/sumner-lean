@@ -1,0 +1,20 @@
+Compiled 69 project modules in this round with the pinned toolchain and warnings treated as errors.
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'SumnerLocal.ThreeArmBounds.Pivot.ThreeFork.inside' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ThreeFork.little' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ThreeFork.tail' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ThreeFork.growth' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.ThreeFork.catalogue_map' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ThreeFork.spare' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ThreeFork.fixed_pivot_obstruction' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkBoundary.boundary' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkBoundary.all_counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+Axiom audit passed for 9 declarations.
+Kernel replay accepted 11 declarations for Sumner_ThreeFork over its direct imports.
+Kernel replay accepted 5 declarations for Sumner_ForkRange over its direct imports.
+Kernel replay accepted 17 declarations for Sumner_ForkLabels over its direct imports.
+Kernel replay accepted 5 declarations for Sumner_ForkSpare over its direct imports.
+Kernel replay accepted 3 declarations for Sumner_ForkBoundary over its direct imports.
+Independent reconstruction of all 746 windows from the original tree labels, both fork signs, and the orientation of the branch agrees with all 632 canonical shapes.
+746 finite windows, 632 distinct trees up to reversal, 46 independent modules.
+121 sites linked to the original branch, pivot, and three leaf labels.

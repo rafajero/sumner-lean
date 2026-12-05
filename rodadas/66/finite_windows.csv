@@ -1,0 +1,747 @@
+index,outward_fork,t,branch_bound,module,graph,proof,coordinate_map,reverse,method
+0,0,0,22,ForkWindow00,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+0,0,1,22,ForkWindow00,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+0,0,2,22,ForkWindow00,g14,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+0,0,3,22,ForkWindow00,g24,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+0,1,0,22,ForkWindow00,g29,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+0,1,1,22,ForkWindow00,g32,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+0,1,2,22,ForkWindow00,g37,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+0,1,3,22,ForkWindow00,g41,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+1,0,0,19,ForkWindow00,g45,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+1,0,1,19,ForkWindow00,g59,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+1,1,0,19,ForkWindow00,g68,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,prune
+1,1,1,19,ForkWindow00,g77,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,prune
+2,0,0,16,ForkWindow00,g85,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+2,1,0,16,ForkWindow00,g106,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+3,0,0,19,ForkWindow01,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+3,0,1,19,ForkWindow01,g1,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+3,1,0,19,ForkWindow01,g2,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+3,1,1,19,ForkWindow01,g3,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+4,0,0,17,ForkWindow01,g4,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+4,1,0,17,ForkWindow01,g19,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+5,0,0,18,ForkWindow01,g27,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+5,0,1,18,ForkWindow01,g28,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+5,1,0,18,ForkWindow01,g29,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+5,1,1,18,ForkWindow01,g32,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+6,0,0,19,ForkWindow01,g39,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+6,0,1,19,ForkWindow01,g40,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+6,1,0,19,ForkWindow01,g41,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+6,1,1,19,ForkWindow01,g42,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+7,0,0,18,ForkWindow02,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+7,0,1,18,ForkWindow02,g11,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+7,1,0,18,ForkWindow02,g24,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+7,1,1,18,ForkWindow02,g30,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+8,0,0,20,ForkWindow02,g37,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+8,0,1,20,ForkWindow02,g38,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+8,0,2,20,ForkWindow02,g39,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,window
+8,1,0,20,ForkWindow02,g43,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+8,1,1,20,ForkWindow02,g45,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+8,1,2,20,ForkWindow02,g79,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,window
+9,0,0,22,ForkWindow02,g81,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+9,0,1,22,ForkWindow02,g85,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+9,0,2,22,ForkWindow02,g88,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+9,0,3,22,ForkWindow02,g91,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+9,1,0,22,ForkWindow03,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+9,1,1,22,ForkWindow03,g1,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+9,1,2,22,ForkWindow03,g7,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+9,1,3,22,ForkWindow03,g11,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+10,0,0,20,ForkWindow03,g15,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+10,0,1,20,ForkWindow03,g17,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+10,0,2,20,ForkWindow03,g20,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+10,1,0,20,ForkWindow03,g25,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+10,1,1,20,ForkWindow03,g26,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+10,1,2,20,ForkWindow03,g29,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+11,0,0,20,ForkWindow03,g15,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+11,0,1,20,ForkWindow03,g17,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+11,0,2,20,ForkWindow03,g20,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+11,1,0,20,ForkWindow03,g25,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+11,1,1,20,ForkWindow03,g26,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+11,1,2,20,ForkWindow03,g29,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+12,0,0,20,ForkWindow03,g32,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+12,0,1,20,ForkWindow03,g33,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+12,0,2,20,ForkWindow03,g34,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+12,1,0,20,ForkWindow03,g36,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+12,1,1,20,ForkWindow04,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+12,1,2,20,ForkWindow04,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+13,0,0,20,ForkWindow03,g32,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+13,0,1,20,ForkWindow03,g33,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+13,0,2,20,ForkWindow03,g34,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+13,1,0,20,ForkWindow03,g36,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+13,1,1,20,ForkWindow04,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+13,1,2,20,ForkWindow04,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+14,0,0,20,ForkWindow03,g32,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+14,0,1,20,ForkWindow03,g33,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+14,0,2,20,ForkWindow03,g34,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+14,1,0,20,ForkWindow03,g36,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+14,1,1,20,ForkWindow04,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+14,1,2,20,ForkWindow04,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+15,0,0,22,ForkWindow04,g10,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+15,0,1,22,ForkWindow04,g15,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+15,0,2,22,ForkWindow04,g20,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+15,0,3,22,ForkWindow04,g24,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+15,1,0,22,ForkWindow04,g28,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+15,1,1,22,ForkWindow04,g29,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+15,1,2,22,ForkWindow04,g32,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+15,1,3,22,ForkWindow04,g35,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+16,0,0,20,ForkWindow04,g38,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+16,0,1,20,ForkWindow04,g40,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+16,0,2,20,ForkWindow04,g42,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+16,1,0,20,ForkWindow04,g44,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+16,1,1,20,ForkWindow05,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+16,1,2,20,ForkWindow05,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+17,0,0,20,ForkWindow04,g38,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+17,0,1,20,ForkWindow04,g40,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+17,0,2,20,ForkWindow04,g42,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+17,1,0,20,ForkWindow04,g44,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+17,1,1,20,ForkWindow05,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+17,1,2,20,ForkWindow05,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+18,0,0,22,ForkWindow05,g11,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+18,0,1,22,ForkWindow05,g13,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+18,0,2,22,ForkWindow05,g19,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+18,0,3,22,ForkWindow05,g23,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+18,1,0,22,ForkWindow05,g27,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+18,1,1,22,ForkWindow05,g28,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+18,1,2,22,ForkWindow05,g30,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+18,1,3,22,ForkWindow05,g32,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+19,0,0,21,ForkWindow05,g35,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+19,0,1,21,ForkWindow05,g38,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+19,0,2,21,ForkWindow05,g41,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+19,1,0,21,ForkWindow05,g44,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+19,1,1,21,ForkWindow06,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+19,1,2,21,ForkWindow06,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+20,0,0,20,ForkWindow06,g11,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+20,0,1,20,ForkWindow06,g14,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+20,0,2,20,ForkWindow06,g17,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+20,1,0,20,ForkWindow06,g22,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+20,1,1,20,ForkWindow06,g23,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+20,1,2,20,ForkWindow06,g26,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+21,0,0,20,ForkWindow06,g11,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+21,0,1,20,ForkWindow06,g14,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+21,0,2,20,ForkWindow06,g17,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+21,1,0,20,ForkWindow06,g22,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+21,1,1,20,ForkWindow06,g23,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+21,1,2,20,ForkWindow06,g26,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+22,0,0,20,ForkWindow06,g29,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+22,0,1,20,ForkWindow06,g30,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+22,0,2,20,ForkWindow06,g31,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+22,1,0,20,ForkWindow06,g35,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+22,1,1,20,ForkWindow06,g36,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+22,1,2,20,ForkWindow06,g38,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+23,0,0,20,ForkWindow06,g29,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+23,0,1,20,ForkWindow06,g30,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+23,0,2,20,ForkWindow06,g31,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+23,1,0,20,ForkWindow06,g35,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+23,1,1,20,ForkWindow06,g36,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+23,1,2,20,ForkWindow06,g38,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+24,0,0,22,ForkWindow07,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+24,0,1,22,ForkWindow07,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+24,0,2,22,ForkWindow07,g11,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+24,0,3,22,ForkWindow07,g15,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+24,1,0,22,ForkWindow07,g19,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+24,1,1,22,ForkWindow07,g20,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+24,1,2,22,ForkWindow07,g23,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+24,1,3,22,ForkWindow07,g27,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+25,0,0,21,ForkWindow07,g30,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+25,0,1,21,ForkWindow07,g32,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+25,0,2,21,ForkWindow07,g35,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+25,1,0,21,ForkWindow07,g38,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+25,1,1,21,ForkWindow07,g39,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+25,1,2,21,ForkWindow07,g42,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+26,0,0,20,ForkWindow08,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+26,0,1,20,ForkWindow08,g4,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+26,0,2,20,ForkWindow08,g8,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+26,1,0,20,ForkWindow08,g13,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+26,1,1,20,ForkWindow08,g14,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+26,1,2,20,ForkWindow08,g17,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+27,0,0,20,ForkWindow08,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+27,0,1,20,ForkWindow08,g4,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+27,0,2,20,ForkWindow08,g8,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+27,1,0,20,ForkWindow08,g13,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+27,1,1,20,ForkWindow08,g14,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+27,1,2,20,ForkWindow08,g17,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+28,0,0,20,ForkWindow08,g21,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+28,0,1,20,ForkWindow08,g29,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+28,0,2,20,ForkWindow08,g43,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+28,1,0,20,ForkWindow08,g58,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+28,1,1,20,ForkWindow08,g66,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+28,1,2,20,ForkWindow08,g76,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+29,0,0,20,ForkWindow08,g21,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+29,0,1,20,ForkWindow08,g29,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+29,0,2,20,ForkWindow08,g43,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+29,1,0,20,ForkWindow08,g58,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+29,1,1,20,ForkWindow08,g66,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+29,1,2,20,ForkWindow08,g76,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+30,0,0,22,ForkWindow08,g81,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+30,0,1,22,ForkWindow08,g84,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+30,0,2,22,ForkWindow09,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+30,0,3,22,ForkWindow09,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+30,1,0,22,ForkWindow09,g9,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+30,1,1,22,ForkWindow09,g11,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+30,1,2,22,ForkWindow09,g14,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+30,1,3,22,ForkWindow09,g17,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+31,0,0,21,ForkWindow09,g20,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+31,0,1,21,ForkWindow09,g24,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+31,0,2,21,ForkWindow09,g27,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+31,1,0,21,ForkWindow09,g29,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+31,1,1,21,ForkWindow09,g31,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+31,1,2,21,ForkWindow09,g33,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+32,0,0,20,ForkWindow09,g35,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+32,0,1,20,ForkWindow09,g60,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,equal
+32,0,2,20,ForkWindow10,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+32,1,0,20,ForkWindow10,g31,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+32,1,1,20,ForkWindow10,g47,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+32,1,2,20,ForkWindow10,g59,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+33,0,0,20,ForkWindow09,g35,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+33,0,1,20,ForkWindow09,g60,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,equal
+33,0,2,20,ForkWindow10,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+33,1,0,20,ForkWindow10,g31,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+33,1,1,20,ForkWindow10,g47,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+33,1,2,20,ForkWindow10,g59,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+34,0,0,21,ForkWindow10,g75,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+34,0,1,21,ForkWindow10,g82,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+34,0,2,21,ForkWindow10,g94,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+34,1,0,21,ForkWindow10,g97,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+34,1,1,21,ForkWindow10,g100,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+34,1,2,21,ForkWindow10,g103,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+35,0,0,21,ForkWindow10,g75,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+35,0,1,21,ForkWindow10,g82,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+35,0,2,21,ForkWindow10,g94,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+35,1,0,21,ForkWindow10,g97,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+35,1,1,21,ForkWindow10,g100,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+35,1,2,21,ForkWindow10,g103,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+36,0,0,22,ForkWindow10,g105,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+36,0,1,22,ForkWindow10,g108,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+36,0,2,22,ForkWindow10,g111,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+36,0,3,22,ForkWindow10,g114,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+36,1,0,22,ForkWindow11,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+36,1,1,22,ForkWindow11,g4,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+36,1,2,22,ForkWindow11,g8,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+36,1,3,22,ForkWindow11,g11,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+37,0,0,22,ForkWindow11,g14,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+37,0,1,22,ForkWindow11,g19,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+37,0,2,22,ForkWindow11,g22,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+37,0,3,22,ForkWindow11,g29,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+37,1,0,22,ForkWindow11,g34,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+37,1,1,22,ForkWindow11,g37,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+37,1,2,22,ForkWindow11,g43,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+37,1,3,22,ForkWindow11,g47,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+38,0,0,20,ForkWindow11,g51,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+38,0,1,20,ForkWindow11,g52,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+38,0,2,20,ForkWindow12,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+38,1,0,20,ForkWindow12,g12,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+38,1,1,20,ForkWindow12,g16,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+38,1,2,20,ForkWindow12,g23,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+39,0,0,22,ForkWindow12,g28,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+39,0,1,22,ForkWindow12,g32,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+39,0,2,22,ForkWindow12,g35,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+39,0,3,22,ForkWindow12,g37,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+39,1,0,22,ForkWindow12,g42,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+39,1,1,22,ForkWindow12,g44,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+39,1,2,22,ForkWindow12,g46,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+39,1,3,22,ForkWindow12,g48,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+40,0,0,20,ForkWindow12,g52,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+40,0,1,20,ForkWindow12,g56,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+40,0,2,20,ForkWindow13,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+40,1,0,20,ForkWindow13,g13,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+40,1,1,20,ForkWindow13,g19,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+40,1,2,20,ForkWindow13,g27,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+41,0,0,20,ForkWindow13,g33,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+41,0,1,20,ForkWindow13,g38,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,one
+41,0,2,20,ForkWindow13,g45,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+41,1,0,20,ForkWindow13,g47,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+41,1,1,20,ForkWindow13,g50,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,one
+41,1,2,20,ForkWindow13,g54,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+42,0,0,20,ForkWindow13,g56,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+42,0,1,20,ForkWindow13,g57,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+42,0,2,20,ForkWindow13,g58,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,window
+42,1,0,20,ForkWindow13,g63,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+42,1,1,20,ForkWindow14,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+42,1,2,20,ForkWindow14,g13,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,window
+43,0,0,20,ForkWindow14,g18,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+43,0,1,20,ForkWindow14,g40,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+43,0,2,20,ForkWindow14,g60,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,equal
+43,1,0,20,ForkWindow14,g65,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+43,1,1,20,ForkWindow14,g74,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+43,1,2,20,ForkWindow14,g79,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,equal
+44,0,0,22,ForkWindow14,g83,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+44,0,1,22,ForkWindow14,g84,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+44,0,2,22,ForkWindow14,g85,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+44,0,3,22,ForkWindow14,g89,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+44,1,0,22,ForkWindow14,g92,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+44,1,1,22,ForkWindow14,g94,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+44,1,2,22,ForkWindow15,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+44,1,3,22,ForkWindow15,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+45,0,0,21,ForkWindow15,g9,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+45,0,1,21,ForkWindow15,g10,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+45,0,2,21,ForkWindow15,g11,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+45,1,0,21,ForkWindow15,g15,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+45,1,1,21,ForkWindow15,g17,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+45,1,2,21,ForkWindow15,g20,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+46,0,0,20,ForkWindow15,g21,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+46,0,1,20,ForkWindow15,g32,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+46,0,2,20,ForkWindow15,g49,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+46,1,0,20,ForkWindow15,g53,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+46,1,1,20,ForkWindow15,g67,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+46,1,2,20,ForkWindow15,g76,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+47,0,0,22,ForkWindow16,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+47,0,1,22,ForkWindow16,g4,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+47,0,2,22,ForkWindow16,g8,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+47,0,3,22,ForkWindow16,g11,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+47,1,0,22,ForkWindow16,g14,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+47,1,1,22,ForkWindow16,g16,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+47,1,2,22,ForkWindow16,g19,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+47,1,3,22,ForkWindow16,g22,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+48,0,0,22,ForkWindow16,g25,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+48,0,1,22,ForkWindow16,g27,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+48,0,2,22,ForkWindow16,g28,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+48,0,3,22,ForkWindow16,g29,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+48,1,0,22,ForkWindow16,g30,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+48,1,1,22,ForkWindow16,g31,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+48,1,2,22,ForkWindow17,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+48,1,3,22,ForkWindow17,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+49,0,0,22,ForkWindow17,g9,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+49,0,1,22,ForkWindow17,g19,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+49,0,2,22,ForkWindow17,g34,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+49,0,3,22,ForkWindow17,g51,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+49,1,0,22,ForkWindow17,g57,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+49,1,1,22,ForkWindow17,g71,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+49,1,2,22,ForkWindow17,g82,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+49,1,3,22,ForkWindow17,g91,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+50,0,0,18,ForkWindow17,g94,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+50,0,1,18,ForkWindow17,g105,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+50,1,0,18,ForkWindow17,g113,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+50,1,1,18,ForkWindow17,g121,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+51,0,0,18,ForkWindow18,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+51,0,1,18,ForkWindow18,g24,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+51,1,0,18,ForkWindow18,g35,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+51,1,1,18,ForkWindow18,g44,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+52,0,0,18,ForkWindow18,g49,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+52,0,1,18,ForkWindow18,g50,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+52,1,0,18,ForkWindow18,g51,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+52,1,1,18,ForkWindow18,g69,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+53,0,0,21,ForkWindow18,g83,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+53,0,1,21,ForkWindow18,g84,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+53,0,2,21,ForkWindow18,g85,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+53,1,0,21,ForkWindow18,g112,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+53,1,1,21,ForkWindow18,g126,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+53,1,2,21,ForkWindow18,g140,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+54,0,0,22,ForkWindow19,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+54,0,1,22,ForkWindow19,g1,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+54,0,2,22,ForkWindow19,g2,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+54,0,3,22,ForkWindow19,g9,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+54,1,0,22,ForkWindow19,g13,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+54,1,1,22,ForkWindow19,g15,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+54,1,2,22,ForkWindow19,g18,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+54,1,3,22,ForkWindow19,g22,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+55,0,0,22,ForkWindow19,g25,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+55,0,1,22,ForkWindow19,g26,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+55,0,2,22,ForkWindow19,g27,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+55,0,3,22,ForkWindow19,g33,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+55,1,0,22,ForkWindow19,g36,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+55,1,1,22,ForkWindow19,g38,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+55,1,2,22,ForkWindow20,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+55,1,3,22,ForkWindow20,g11,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+56,0,0,22,ForkWindow20,g17,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+56,0,1,22,ForkWindow20,g20,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+56,0,2,22,ForkWindow20,g23,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+56,0,3,22,ForkWindow20,g28,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+56,1,0,22,ForkWindow20,g32,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+56,1,1,22,ForkWindow20,g34,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+56,1,2,22,ForkWindow20,g37,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+56,1,3,22,ForkWindow20,g40,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+57,0,0,22,ForkWindow20,g42,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+57,0,1,22,ForkWindow20,g45,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+57,0,2,22,ForkWindow20,g49,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+57,0,3,22,ForkWindow20,g52,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+57,1,0,22,ForkWindow21,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+57,1,1,22,ForkWindow21,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+57,1,2,22,ForkWindow21,g13,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+57,1,3,22,ForkWindow21,g20,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+58,0,0,22,ForkWindow21,g26,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+58,0,1,22,ForkWindow21,g30,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+58,0,2,22,ForkWindow21,g33,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+58,0,3,22,ForkWindow21,g37,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+58,1,0,22,ForkWindow21,g41,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+58,1,1,22,ForkWindow21,g43,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+58,1,2,22,ForkWindow21,g45,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+58,1,3,22,ForkWindow21,g47,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+59,0,0,22,ForkWindow21,g49,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,equal
+59,0,1,22,ForkWindow21,g54,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,equal
+59,0,2,22,ForkWindow22,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,equal
+59,0,3,22,ForkWindow22,g9,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,equal
+59,1,0,22,ForkWindow22,g15,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,equal
+59,1,1,22,ForkWindow22,g18,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,equal
+59,1,2,22,ForkWindow22,g22,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,equal
+59,1,3,22,ForkWindow22,g27,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,equal
+60,0,0,22,ForkWindow22,g31,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+60,0,1,22,ForkWindow22,g34,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+60,0,2,22,ForkWindow22,g38,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+60,0,3,22,ForkWindow22,g41,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+60,1,0,22,ForkWindow22,g44,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+60,1,1,22,ForkWindow22,g46,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+60,1,2,22,ForkWindow22,g49,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+60,1,3,22,ForkWindow22,g52,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+61,0,0,22,ForkWindow23,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+61,0,1,22,ForkWindow23,g1,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+61,0,2,22,ForkWindow23,g2,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+61,0,3,22,ForkWindow23,g12,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+61,1,0,22,ForkWindow23,g18,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+61,1,1,22,ForkWindow23,g21,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+61,1,2,22,ForkWindow23,g26,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+61,1,3,22,ForkWindow23,g32,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+62,0,0,22,ForkWindow23,g36,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+62,0,1,22,ForkWindow23,g38,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+62,0,2,22,ForkWindow23,g41,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+62,0,3,22,ForkWindow23,g44,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+62,1,0,22,ForkWindow23,g47,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+62,1,1,22,ForkWindow23,g49,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+62,1,2,22,ForkWindow24,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+62,1,3,22,ForkWindow24,g8,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+63,0,0,21,ForkWindow24,g12,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+63,0,1,21,ForkWindow24,g16,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+63,0,2,21,ForkWindow24,g21,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+63,1,0,21,ForkWindow24,g27,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+63,1,1,21,ForkWindow24,g30,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+63,1,2,21,ForkWindow24,g35,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+64,0,0,22,ForkWindow24,g38,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+64,0,1,22,ForkWindow24,g41,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+64,0,2,22,ForkWindow24,g43,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+64,0,3,22,ForkWindow24,g45,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+64,1,0,22,ForkWindow24,g49,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+64,1,1,22,ForkWindow24,g51,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+64,1,2,22,ForkWindow25,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+64,1,3,22,ForkWindow25,g7,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+65,0,0,21,ForkWindow25,g11,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,equal
+65,0,1,21,ForkWindow25,g15,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,equal
+65,0,2,21,ForkWindow25,g19,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,equal
+65,1,0,21,ForkWindow25,g25,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,equal
+65,1,1,21,ForkWindow25,g28,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,equal
+65,1,2,21,ForkWindow25,g32,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,equal
+66,0,0,22,ForkWindow25,g36,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+66,0,1,22,ForkWindow25,g39,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+66,0,2,22,ForkWindow25,g43,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+66,0,3,22,ForkWindow25,g46,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+66,1,0,22,ForkWindow25,g49,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+66,1,1,22,ForkWindow25,g51,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+66,1,2,22,ForkWindow26,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+66,1,3,22,ForkWindow26,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+67,0,0,22,ForkWindow26,g9,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+67,0,1,22,ForkWindow26,g10,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+67,0,2,22,ForkWindow26,g11,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+67,0,3,22,ForkWindow26,g15,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+67,1,0,22,ForkWindow26,g18,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+67,1,1,22,ForkWindow26,g20,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+67,1,2,22,ForkWindow26,g23,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+67,1,3,22,ForkWindow26,g25,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+68,0,0,22,ForkWindow26,g27,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,one
+68,0,1,22,ForkWindow26,g43,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,one
+68,0,2,22,ForkWindow26,g60,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+68,0,3,22,ForkWindow26,g63,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+68,1,0,22,ForkWindow27,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+68,1,1,22,ForkWindow27,g4,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+68,1,2,22,ForkWindow27,g8,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+68,1,3,22,ForkWindow27,g11,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+69,0,0,20,ForkWindow27,g14,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+69,0,1,20,ForkWindow27,g15,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+69,0,2,20,ForkWindow27,g16,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+69,1,0,20,ForkWindow27,g23,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+69,1,1,20,ForkWindow27,g42,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+69,1,2,20,ForkWindow27,g52,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+70,0,0,22,ForkWindow27,g55,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+70,0,1,22,ForkWindow27,g64,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+70,0,2,22,ForkWindow27,g77,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+70,0,3,22,ForkWindow27,g91,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+70,1,0,22,ForkWindow28,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+70,1,1,22,ForkWindow28,g14,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+70,1,2,22,ForkWindow28,g28,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+70,1,3,22,ForkWindow28,g41,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+71,0,0,17,ForkWindow28,g47,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+71,1,0,17,ForkWindow28,g48,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+72,0,0,16,ForkWindow28,g52,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+72,1,0,16,ForkWindow28,g69,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+73,0,0,22,ForkWindow28,g81,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+73,0,1,22,ForkWindow28,g82,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+73,0,2,22,ForkWindow28,g83,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+73,0,3,22,ForkWindow28,g88,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+73,1,0,22,ForkWindow28,g91,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+73,1,1,22,ForkWindow28,g93,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+73,1,2,22,ForkWindow29,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+73,1,3,22,ForkWindow29,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+74,0,0,22,ForkWindow29,g9,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+74,0,1,22,ForkWindow29,g22,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+74,0,2,22,ForkWindow29,g29,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+74,0,3,22,ForkWindow29,g39,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,growth
+74,1,0,22,ForkWindow29,g46,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+74,1,1,22,ForkWindow29,g51,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+74,1,2,22,ForkWindow29,g58,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+74,1,3,22,ForkWindow29,g63,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,growth
+75,0,0,20,ForkWindow29,g68,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+75,0,1,20,ForkWindow29,g75,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+75,0,2,20,ForkWindow29,g79,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+75,1,0,20,ForkWindow29,g83,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+75,1,1,20,ForkWindow30,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+75,1,2,20,ForkWindow30,g12,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+76,0,0,17,ForkWindow30,g19,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+76,1,0,17,ForkWindow30,g28,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+77,0,0,17,ForkWindow30,g38,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+77,1,0,17,ForkWindow30,g54,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+78,0,0,18,ForkWindow30,g58,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+78,0,1,18,ForkWindow30,g61,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+78,1,0,18,ForkWindow30,g66,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+78,1,1,18,ForkWindow30,g69,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+79,0,0,19,ForkWindow30,g73,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+79,0,1,19,ForkWindow30,g76,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+79,1,0,19,ForkWindow30,g79,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+79,1,1,19,ForkWindow30,g81,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+80,0,0,17,ForkWindow31,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+80,1,0,17,ForkWindow31,g1,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+81,0,0,17,ForkWindow31,g2,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+81,1,0,17,ForkWindow31,g7,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+82,0,0,19,ForkWindow31,g10,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+82,0,1,19,ForkWindow31,g11,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+82,1,0,19,ForkWindow31,g12,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+82,1,1,19,ForkWindow31,g16,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+83,0,0,19,ForkWindow31,g27,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+83,0,1,19,ForkWindow31,g28,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+83,1,0,19,ForkWindow31,g29,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+83,1,1,19,ForkWindow31,g30,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+84,0,0,18,ForkWindow31,g31,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+84,0,1,18,ForkWindow31,g34,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+84,1,0,18,ForkWindow32,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+84,1,1,18,ForkWindow32,g12,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+85,0,0,20,ForkWindow32,g20,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+85,0,1,20,ForkWindow32,g21,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+85,0,2,20,ForkWindow32,g22,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,window
+85,1,0,20,ForkWindow32,g27,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,window
+85,1,1,20,ForkWindow32,g47,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,window
+85,1,2,20,ForkWindow32,g51,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,window
+86,0,0,22,ForkWindow32,g53,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+86,0,1,22,ForkWindow32,g57,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+86,0,2,22,ForkWindow32,g61,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+86,0,3,22,ForkWindow32,g64,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+86,1,0,22,ForkWindow32,g68,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+86,1,1,22,ForkWindow32,g69,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+86,1,2,22,ForkWindow33,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+86,1,3,22,ForkWindow33,g8,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+87,0,0,21,ForkWindow33,g12,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+87,0,1,21,ForkWindow33,g14,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+87,0,2,21,ForkWindow33,g17,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+87,1,0,21,ForkWindow33,g22,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+87,1,1,21,ForkWindow33,g23,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+87,1,2,21,ForkWindow33,g26,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+88,0,0,20,ForkWindow33,g29,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+88,0,1,20,ForkWindow33,g31,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+88,0,2,20,ForkWindow33,g36,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+88,1,0,20,ForkWindow33,g38,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+88,1,1,20,ForkWindow33,g39,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+88,1,2,20,ForkWindow33,g42,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+89,0,0,20,ForkWindow33,g29,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+89,0,1,20,ForkWindow33,g31,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+89,0,2,20,ForkWindow33,g36,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+89,1,0,20,ForkWindow33,g38,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+89,1,1,20,ForkWindow33,g39,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+89,1,2,20,ForkWindow33,g42,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+90,0,0,20,ForkWindow34,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+90,0,1,20,ForkWindow34,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+90,0,2,20,ForkWindow34,g9,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+90,1,0,20,ForkWindow34,g14,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+90,1,1,20,ForkWindow34,g15,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+90,1,2,20,ForkWindow34,g18,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+91,0,0,20,ForkWindow34,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+91,0,1,20,ForkWindow34,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+91,0,2,20,ForkWindow34,g9,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+91,1,0,20,ForkWindow34,g14,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+91,1,1,20,ForkWindow34,g15,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+91,1,2,20,ForkWindow34,g18,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+92,0,0,20,ForkWindow34,g22,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+92,0,1,20,ForkWindow34,g25,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+92,0,2,20,ForkWindow34,g28,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+92,1,0,20,ForkWindow34,g31,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+92,1,1,20,ForkWindow34,g32,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+92,1,2,20,ForkWindow34,g35,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+93,0,0,20,ForkWindow34,g22,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+93,0,1,20,ForkWindow34,g25,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+93,0,2,20,ForkWindow34,g28,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+93,1,0,20,ForkWindow34,g31,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+93,1,1,20,ForkWindow34,g32,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+93,1,2,20,ForkWindow34,g35,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+94,0,0,20,ForkWindow34,g22,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+94,0,1,20,ForkWindow34,g25,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+94,0,2,20,ForkWindow34,g28,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+94,1,0,20,ForkWindow34,g31,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+94,1,1,20,ForkWindow34,g32,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+94,1,2,20,ForkWindow34,g35,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+95,0,0,22,ForkWindow34,g38,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+95,0,1,22,ForkWindow34,g42,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+95,0,2,22,ForkWindow35,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+95,0,3,22,ForkWindow35,g14,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+95,1,0,22,ForkWindow35,g19,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+95,1,1,22,ForkWindow35,g22,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+95,1,2,22,ForkWindow35,g28,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+95,1,3,22,ForkWindow35,g32,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+96,0,0,22,ForkWindow35,g36,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+96,0,1,22,ForkWindow35,g40,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+96,0,2,22,ForkWindow35,g43,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+96,0,3,22,ForkWindow35,g46,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+96,1,0,22,ForkWindow35,g49,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+96,1,1,22,ForkWindow35,g51,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+96,1,2,22,ForkWindow35,g54,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+96,1,3,22,ForkWindow35,g57,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+97,0,0,21,ForkWindow36,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+97,0,1,21,ForkWindow36,g1,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+97,0,2,21,ForkWindow36,g2,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+97,1,0,21,ForkWindow36,g22,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+97,1,1,21,ForkWindow36,g36,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+97,1,2,21,ForkWindow36,g44,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+98,0,0,21,ForkWindow36,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+98,0,1,21,ForkWindow36,g1,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+98,0,2,21,ForkWindow36,g2,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+98,1,0,21,ForkWindow36,g22,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+98,1,1,21,ForkWindow36,g36,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+98,1,2,21,ForkWindow36,g44,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+99,0,0,22,ForkWindow36,g49,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+99,0,1,22,ForkWindow36,g59,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+99,0,2,22,ForkWindow36,g71,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+99,0,3,22,ForkWindow36,g75,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+99,1,0,22,ForkWindow36,g78,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+99,1,1,22,ForkWindow36,g79,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+99,1,2,22,ForkWindow36,g90,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+99,1,3,22,ForkWindow36,g93,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+100,0,0,21,ForkWindow37,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+100,0,1,21,ForkWindow37,g1,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+100,0,2,21,ForkWindow37,g2,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+100,1,0,21,ForkWindow37,g14,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+100,1,1,21,ForkWindow37,g15,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+100,1,2,21,ForkWindow37,g33,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+101,0,0,20,ForkWindow37,g38,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+101,0,1,20,ForkWindow37,g39,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+101,0,2,20,ForkWindow37,g40,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+101,1,0,20,ForkWindow37,g48,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+101,1,1,20,ForkWindow37,g54,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+101,1,2,20,ForkWindow37,g58,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+102,0,0,22,ForkWindow37,g63,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+102,0,1,22,ForkWindow37,g66,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+102,0,2,22,ForkWindow38,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+102,0,3,22,ForkWindow38,g10,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+102,1,0,22,ForkWindow38,g15,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+102,1,1,22,ForkWindow38,g18,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+102,1,2,22,ForkWindow38,g24,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+102,1,3,22,ForkWindow38,g28,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+103,0,0,22,ForkWindow38,g32,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+103,0,1,22,ForkWindow38,g33,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+103,0,2,22,ForkWindow38,g34,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,path
+103,0,3,22,ForkWindow38,g35,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,path
+103,1,0,22,ForkWindow38,g36,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+103,1,1,22,ForkWindow38,g37,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+103,1,2,22,ForkWindow38,g38,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,path
+103,1,3,22,ForkWindow38,g39,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,path
+104,0,0,21,ForkWindow39,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+104,0,1,21,ForkWindow39,g20,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+104,0,2,21,ForkWindow39,g30,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+104,1,0,21,ForkWindow39,g40,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+104,1,1,21,ForkWindow39,g51,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+104,1,2,21,ForkWindow39,g62,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,growth
+105,0,0,21,ForkWindow39,g70,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+105,0,1,21,ForkWindow39,g74,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+105,0,2,21,ForkWindow39,g76,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+105,1,0,21,ForkWindow39,g78,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+105,1,1,21,ForkWindow39,g80,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+105,1,2,21,ForkWindow39,g82,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+106,0,0,20,ForkWindow39,g84,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+106,0,1,20,ForkWindow39,g85,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+106,0,2,20,ForkWindow40,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,path
+106,1,0,20,ForkWindow40,g1,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+106,1,1,20,ForkWindow40,g2,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+106,1,2,20,ForkWindow40,g3,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,path
+107,0,0,20,ForkWindow40,g4,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,growth
+107,0,1,20,ForkWindow40,g17,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+107,0,2,20,ForkWindow40,g30,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+107,1,0,20,ForkWindow40,g35,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+107,1,1,20,ForkWindow40,g36,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+107,1,2,20,ForkWindow40,g47,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+108,0,0,21,ForkWindow40,g50,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+108,0,1,21,ForkWindow40,g51,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+108,0,2,21,ForkWindow40,g52,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+108,1,0,21,ForkWindow40,g56,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+108,1,1,21,ForkWindow41,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,growth
+108,1,2,21,ForkWindow41,g31,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+109,0,0,22,ForkWindow41,g35,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+109,0,1,22,ForkWindow41,g37,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+109,0,2,22,ForkWindow41,g41,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+109,0,3,22,ForkWindow41,g46,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+109,1,0,22,ForkWindow41,g50,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+109,1,1,22,ForkWindow41,g51,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+109,1,2,22,ForkWindow41,g54,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+109,1,3,22,ForkWindow41,g57,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+110,0,0,20,ForkWindow41,g60,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+110,0,1,20,ForkWindow41,g61,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+110,0,2,20,ForkWindow41,g62,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+110,1,0,20,ForkWindow41,g65,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+110,1,1,20,ForkWindow42,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+110,1,2,20,ForkWindow42,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+111,0,0,20,ForkWindow41,g60,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+111,0,1,20,ForkWindow41,g61,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+111,0,2,20,ForkWindow41,g62,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+111,1,0,20,ForkWindow41,g65,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+111,1,1,20,ForkWindow42,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+111,1,2,20,ForkWindow42,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+112,0,0,22,ForkWindow42,g11,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+112,0,1,22,ForkWindow42,g14,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+112,0,2,22,ForkWindow42,g19,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+112,0,3,22,ForkWindow42,g23,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+112,1,0,22,ForkWindow42,g27,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+112,1,1,22,ForkWindow42,g28,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+112,1,2,22,ForkWindow42,g31,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+112,1,3,22,ForkWindow42,g34,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+113,0,0,20,ForkWindow42,g37,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+113,0,1,20,ForkWindow42,g38,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+113,0,2,20,ForkWindow42,g39,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+113,1,0,20,ForkWindow42,g45,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+113,1,1,20,ForkWindow43,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+113,1,2,20,ForkWindow43,g10,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+114,0,0,20,ForkWindow42,g37,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,path
+114,0,1,20,ForkWindow42,g38,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,path
+114,0,2,20,ForkWindow42,g39,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+114,1,0,20,ForkWindow42,g45,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+114,1,1,20,ForkWindow43,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+114,1,2,20,ForkWindow43,g10,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+115,0,0,22,ForkWindow43,g17,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+115,0,1,22,ForkWindow43,g22,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+115,0,2,22,ForkWindow43,g25,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+115,0,3,22,ForkWindow43,g30,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+115,1,0,22,ForkWindow43,g34,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+115,1,1,22,ForkWindow43,g35,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+115,1,2,22,ForkWindow43,g38,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+115,1,3,22,ForkWindow43,g41,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+116,0,0,20,ForkWindow43,g44,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+116,0,1,20,ForkWindow43,g46,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+116,0,2,20,ForkWindow43,g49,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+116,1,0,20,ForkWindow43,g52,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+116,1,1,20,ForkWindow44,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+116,1,2,20,ForkWindow44,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+117,0,0,20,ForkWindow43,g44,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+117,0,1,20,ForkWindow43,g46,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+117,0,2,20,ForkWindow43,g49,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+117,1,0,20,ForkWindow43,g52,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+117,1,1,20,ForkWindow44,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+117,1,2,20,ForkWindow44,g6,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+118,0,0,22,ForkWindow44,g11,case2,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,cross
+118,0,1,22,ForkWindow44,g15,case3,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+118,0,2,22,ForkWindow44,g20,case4,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+118,0,3,22,ForkWindow44,g24,case5,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+118,1,0,22,ForkWindow44,g28,case6,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+118,1,1,22,ForkWindow44,g29,case7,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,cross
+118,1,2,22,ForkWindow44,g32,case8,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,cross
+118,1,3,22,ForkWindow44,g35,case9,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,0,cross
+119,0,0,20,ForkWindow44,g38,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,equal
+119,0,1,20,ForkWindow44,g42,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,equal
+119,0,2,20,ForkWindow44,g45,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,equal
+119,1,0,20,ForkWindow44,g48,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+119,1,1,20,ForkWindow45,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,equal
+119,1,2,20,ForkWindow45,g8,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,equal
+120,0,0,20,ForkWindow44,g38,case10,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,equal
+120,0,1,20,ForkWindow44,g42,case11,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,equal
+120,0,2,20,ForkWindow44,g45,case12,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,equal
+120,1,0,20,ForkWindow44,g48,case13,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,0,previous
+120,1,1,20,ForkWindow45,g0,case0,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,equal
+120,1,2,20,ForkWindow45,g8,case1,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,0,equal
