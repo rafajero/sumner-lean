@@ -1,0 +1,23 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Thirteen proof modules compiled with warnings treated as errors.
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.choose_low' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.with_source' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.two_saved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.four_saved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.catalogue_map' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.siteFrom' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.all_121_two' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.all_121_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.maximum_threshold' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.uniform' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.Pilot38.all_counts' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.ForkSavings.Pilot40.all_counts' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]
+Kernel replay succeeded for 92 declarations in the round-69 structural modules.
+Compiler-only auxiliaries excluded: 31. No checked declaration depends on them.
+Reproduced both certificate generators and their CSV tables.
