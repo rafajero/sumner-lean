@@ -1,0 +1,36 @@
+import Sumner_ShortestRoutes
+set_option linter.hashCommand false
+
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.mem_releaseSite
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.expose
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.neighbor_matched
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.useful_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.one_site_bound
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.commute
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.gain_at_exit
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.layer_sub
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.layer_stable
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.mem_last_layer
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.useful_layer
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.opening
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.travel_keeps
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.construct
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.mem_tails
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.all_simple_tails
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.route_gain
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.place_eq
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.terminal_room
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.place_core
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.search_spec
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.has_maximum
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.flag_iff
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Sites.search_exact
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.DeepSites.sign_eq
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.DeepSites.old_board
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.DeepSites.deep_reaches
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.DeepSites.every_origin
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.DeepSites.pair_table
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.DeepSites.seven_routes
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.DeepSites.representative_legal
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.DeepSites.minimum_values
+#print axioms SumnerLocal.ThreeArmBounds.Pivot.LeafHall.Exchange.Example.DeepSites.shortest
