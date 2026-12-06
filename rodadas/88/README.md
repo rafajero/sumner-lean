@@ -1,0 +1,11 @@
+# Rodada 88 · Uma troca interna nas sete podas adversas
+
+O alvo continua sendo a conjectura de Sumner para toda árvore orientada de ordem n ≥ 2 em todo torneio de ordem 2n−2. Investigamos a escolha do núcleo no ramo H3, a partir das sete imersões explícitas `badCopy` da rodada 87.
+
+Em `exchange`, a imagem de um vértice diferente do pai pode ser transferida para uma vaga se todas as suas arestas incidentes forem preservadas. Se o sítio liberado tiver o sentido certo para a última folha, obtém-se uma imersão completa com todos os demais rótulos fixos. Para um segmento dirigido a → l → c, seja W um conjunto de vagas permitidas, já excluídas as reservas. Uma vaga x serve exatamente quando f(a) → x → f(c). Em particular, se f(a) tem mais sucessores em W que f(c), a diferença dos conjuntos contém um destino válido. O lema `path_score_gain` formaliza esta condição suficiente.
+
+Em cada uma das sete cópias adversas, o rótulo 3 está no segmento 2 → 3 → 4. Escolhendo W fora da poda e dos três predecessores internos do pai, a desigualdade estrita vale nas sete. As contagens de destinos possíveis, na ordem das imagens do pai de 9 a 15, são 8, 7, 7, 9, 6, 6 e 6. O verificador Python reconstrói a árvore e o torneio e confere todas as 49 imersões. O teorema Lean `repair_bad` certifica um destino por cópia, preservando a imagem do pai, os demais rótulos e as três reservas. A R87 já excluiu toda extensão com o núcleo fixo. Portanto, nessas sete cópias o mínimo de rótulos internos a mudar é exatamente um.
+
+Reutilizamos a extensão por folha da R85, a troca da R86, as testemunhas e a obstrução da R87, e a transposição e a monotonicidade do cardinal de conjuntos finitos da Mathlib. A R82 já exibe outra instância que exige três mudanças de núcleo. A comparação com as rodadas 77, 81–82 e 85–87 e com o quadro público H3 situa o resultado como refinamento dos exemplos. Não se reivindica novidade para a desigualdade elementar de cardinalidades.
+
+A lacuna é deduzir, com as duas reservas da hipótese indutiva, a existência de uma poda e de um rótulo interno com destino compatível. Próximo teste: fixar pai e reservas e variar a poda para tentar excluir simultaneamente a inclusão das vizinhanças de saída em todos os segmentos úteis. No caso de inclusão persistente, examinar trocas de dois ou mais rótulos. A conjectura geral continua aberta.
