@@ -1,0 +1,163 @@
+'SumnerLocal.Round96.transversal_quota' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.Round96.Cert.start' depends on axioms: [propext]
+'SumnerLocal.Round96.Cert.blocked_two' depends on axioms: [propext]
+'SumnerLocal.Round96.Cert.repair_three' depends on axioms: [propext]
+'SumnerLocal.Round96.Cert.ten_both' depends on axioms: [propext]
+'SumnerLocal.Round96.Cert.all_36' depends on axioms: [propext]
+exterior scores {1: 4, 3: 4, 4: 5, 5: 4, 7: 4, 9: 4, 10: 4, 12: 5, 13: 4, 14: 4, 15: 4, 17: 4, 18: 4, 21: 4, 22: 4, 23: 4, 24: 4, 25: 4, 26: 4, 27: 4, 28: 4, 29: 4, 30: 4, 31: 4, 32: 4, 33: 4, 34: 4, 35: 4, 36: 4, 37: 4, 38: 4, 39: 4, 40: 4, 41: 4}
+critical 128 score histogram Counter({4: 32, 5: 2})
+outgoing catalog 47 common []
+giant occupancy Counter({0: 47})
+all masks [337065, 598441, 598442, 598444, 599209, 811314, 811316, 811362, 811364, 811426, 811428, 827698, 827700, 827746, 827748, 827810, 827812, 860466, 860468, 860514, 860516, 860578, 860580, 1335602, 1335604, 1335650, 1335652, 1335714, 1335716, 1351986, 1351988, 1352034, 1352036, 1352098, 1352100, 1384754, 1384756, 1384802, 1384804, 1384866, 1384868, 1640773, 1640777, 1640837, 1640841, 1646921, 1646985]
+single 10 8 old surviving 3 repair 2 o2 o4 o5 i2 i5 i4
+single 3 8 old surviving 9 blocked o4 o5
+single 9 19 old surviving 20 repair 2 o4 o3 o5
+single 1 8 old surviving 22 blocked o2 o4 o5
+single 9 20 old surviving 23 repair 2 o4 o5 o3
+single 9 16 old surviving 25 profile changed o4 o5
+single 30 2 old surviving 27 blocked o4 o5
+single 21 2 old surviving 27 blocked o4 o5
+single 36 2 old surviving 27 blocked o4 o5
+single 38 2 old surviving 27 blocked o4 o5
+single 26 2 old surviving 27 blocked o4 o5
+single 28 2 old surviving 27 blocked o4 o5
+single 32 2 old surviving 27 blocked o4 o5
+single 34 2 old surviving 27 blocked o4 o5
+single 22 2 old surviving 27 blocked o4 o5
+single 24 2 old surviving 27 blocked o4 o5
+single 35 2 old surviving 27 blocked o4 o5
+single 39 2 old surviving 27 blocked o4 o5
+single 40 2 old surviving 27 blocked o4 o5
+single 37 2 old surviving 27 blocked o4 o5
+single 41 2 old surviving 27 blocked o4 o5
+single 1 2 old surviving 27 blocked o4 o5 o3
+single 10 16 old surviving 27 blocked o4 o5 i5 i4
+single 31 2 old surviving 27 blocked o4 o5
+single 33 2 old surviving 27 blocked o4 o5
+single 23 2 old surviving 27 blocked o4 o5
+single 27 2 old surviving 27 blocked o4 o5
+single 17 19 old surviving 27 blocked o4 o5 i5
+single 25 2 old surviving 27 blocked o4 o5
+single 29 2 old surviving 27 blocked o4 o5
+single 17 20 old surviving 31 blocked o4 o5 i5
+single 15 19 old surviving 31 blocked o3 o2 o5 o4
+single 37 6 old surviving 32 repair 2 o4 o5
+single 27 6 old surviving 32 repair 2 o4 o5
+single 29 6 old surviving 32 repair 2 o4 o5
+single 40 6 old surviving 32 repair 2 o4 o5
+single 33 6 old surviving 32 repair 2 o4 o5
+single 30 6 old surviving 32 repair 2 o4 o5
+single 36 6 old surviving 32 repair 2 o4 o5
+single 23 6 old surviving 32 repair 2 o4 o5
+single 25 6 old surviving 32 repair 2 o4 o5
+single 26 6 old surviving 32 repair 2 o4 o5
+single 1 16 old surviving 32 blocked o4 o5
+single 7 8 old surviving 32 blocked o4 o5 i4 i3 i5
+single 32 6 old surviving 32 repair 2 o4 o5
+single 34 6 old surviving 32 repair 2 o4 o5
+single 21 6 old surviving 32 repair 2 o4 o5
+single 38 6 old surviving 32 repair 2 o4 o5
+single 22 6 old surviving 32 repair 2 o4 o5
+single 24 6 old surviving 32 repair 2 o4 o5
+single 35 6 old surviving 32 repair 2 o4 o5
+single 39 6 old surviving 32 repair 2 o4 o5
+single 41 6 old surviving 32 repair 2 o4 o5
+single 28 6 old surviving 32 repair 2 o4 o5
+single 31 6 old surviving 32 repair 2 o4 o5
+single 3 16 old surviving 33 blocked o4 o5
+single 3 6 old surviving 34 repair 2 o4 o5
+single 15 20 old surviving 35 blocked o4 o5
+single 15 16 old surviving 36 blocked o4 o5
+single 14 16 old surviving 36 blocked o4 o5
+single 18 19 old surviving 37 blocked o3 o2 o5 o4
+single 14 19 old surviving 37 blocked o3 o2 o5 o4
+single 17 6 old surviving 37 repair 1 o4 o5 i5
+single 7 19 old surviving 38 blocked o3 o2 o5 o4 i3 i5
+single 7 20 old surviving 38 repair 2 o4 o5 o3 i4 i3 i5
+single 1 6 old surviving 38 repair 2 o4 o5
+single 18 8 old surviving 38 blocked o2 o4 o5 i5
+single 18 0 old surviving 39 blocked o2 o3 o4 o5 i5
+single 15 6 old surviving 40 repair 2 o4 o5
+single 30 0 old surviving 41 repair 1 o4 o5
+single 5 19 old surviving 41 blocked o3 o5 o4
+single 21 0 old surviving 41 repair 1 o4 o5
+single 36 0 old surviving 41 repair 1 o4 o5
+single 38 0 old surviving 41 repair 1 o4 o5
+single 26 0 old surviving 41 repair 1 o4 o5
+single 28 0 old surviving 41 repair 1 o4 o5
+single 32 0 old surviving 41 repair 1 o4 o5
+single 34 0 old surviving 41 repair 1 o4 o5
+single 22 0 old surviving 41 repair 1 o4 o5
+single 24 0 old surviving 41 repair 1 o4 o5
+single 35 0 old surviving 41 repair 1 o4 o5
+single 39 0 old surviving 41 repair 1 o4 o5
+single 37 0 old surviving 41 repair 1 o4 o5
+single 41 0 old surviving 41 repair 1 o4 o5
+single 31 0 old surviving 41 repair 1 o4 o5
+single 33 0 old surviving 41 repair 1 o4 o5
+single 5 20 old surviving 41 blocked o4 o5 o3
+single 10 0 old surviving 41 repair 2 o3 o4 o5 i5
+single 23 0 old surviving 41 repair 1 o4 o5
+single 27 0 old surviving 41 repair 1 o4 o5
+single 25 0 old surviving 41 repair 1 o4 o5
+single 29 0 old surviving 41 repair 1 o4 o5
+single 40 0 old surviving 41 repair 1 o4 o5
+single 14 20 old surviving 41 blocked o4 o5 i5
+single 30 11 old surviving 43 repair 2 o4 o5
+single 36 11 old surviving 43 repair 2 o4 o5
+single 38 11 old surviving 43 repair 2 o4 o5
+single 25 11 old surviving 43 repair 2 o4 o5
+single 26 11 old surviving 43 repair 2 o4 o5
+single 28 11 old surviving 43 repair 2 o4 o5
+single 32 11 old surviving 43 repair 2 o4 o5
+single 13 16 old surviving 43 profile changed o4 o5 i5
+single 34 11 old surviving 43 repair 2 o4 o5
+single 21 11 old surviving 43 repair 2 o4 o5
+single 5 11 old surviving 43 blocked o4 o5 o3
+single 13 0 old surviving 43 blocked o2 o3 o4 o5
+single 40 11 old surviving 43 repair 2 o4 o5
+single 22 11 old surviving 43 repair 2 o4 o5
+single 13 11 old surviving 43 profile changed o4 o5 o3 i5
+single 24 11 old surviving 43 repair 2 o4 o5
+single 35 11 old surviving 43 repair 2 o4 o5
+single 39 11 old surviving 43 repair 2 o4 o5
+single 37 11 old surviving 43 repair 2 o4 o5
+single 41 11 old surviving 43 repair 2 o4 o5
+single 31 11 old surviving 43 repair 2 o4 o5
+single 33 11 old surviving 43 repair 2 o4 o5
+single 9 11 old surviving 43 profile changed o5 o4
+single 10 11 old surviving 43 repair 2 o4 o5 i5 i4
+single 23 11 old surviving 43 repair 2 o4 o5
+single 27 11 old surviving 43 repair 2 o4 o5
+single 29 11 old surviving 43 repair 2 o4 o5
+single 18 2 old surviving 44 blocked o4 o5 i5
+single 5 6 old surviving 44 blocked o4 o5
+single 14 6 old surviving 44 repair 2 o4 o5 i5
+single 17 11 old surviving 45 blocked o4 o5
+single 7 11 old surviving 45 repair 2 o4 o5 o3 i4 i3 i5
+single 13 2 old surviving 45 blocked o4 o5 o3 i5
+single 3 0 old surviving 45 blocked o2 o3 o4 o5
+single summary Counter({'repair 2': 53, 'blocked': 49, 'repair 1': 22, 'profile changed': 4})
+score (anchor,forced) Counter({(2, 2): 28, (3, 1): 4, (1, 3): 3, (2, 3): 2, (4, 1): 1})
+pair domain 364 38336 7336 old survivors histogram [(0, 138), (1, 299), (2, 220), (3, 635), (4, 134), (5, 1902), (6, 136), (7, 1970), (8, 803), (9, 1231), (10, 55), (11, 79), (12, 57), (13, 107), (14, 268), (15, 243), (16, 343), (17, 852), (18, 479), (19, 1704), (20, 1625), (21, 1297), (22, 764), (23, 2241), (24, 920), (25, 2303), (26, 1043), (27, 899), (28, 376), (29, 2431), (30, 2154), (31, 1721), (32, 1003), (33, 506), (34, 167), (35, 601), (36, 777), (37, 697), (38, 481), (39, 430), (40, 325), (41, 2708), (42, 486), (43, 641), (44, 63), (45, 17), (46, 5)]
+uncovered 58 Counter({'repair 1': 48, 'profile changed': 46, 'repair 2': 35, 'blocked': 9})
+paired ((0, 5), (1, 16)) 1 o5 i5
+paired ((0, 5), (14, 16)) 1 o5 i5
+paired ((0, 5), (15, 16)) 1 o4 o5 i5
+paired ((3, 8), (14, 16)) 1 o4 o5
+paired ((3, 8), (15, 16)) 1 o4 o5
+paired ((11, 18), (14, 16)) 1 o5 i4 i5
+paired ((11, 18), (14, 19)) 1 o5 o3 o4 i5 i4
+paired ((11, 18), (15, 16)) 1 o5 o4 o3 i4 i5
+paired ((11, 18), (15, 19)) 1 o5 o3 o4 i4 i5
+Size 2: excluded both signs on 861 subsets.
+Size 4: excluded both signs on 111930 subsets.
+Size 6: excluded both signs on 5245786 subsets.
+both signs, 8-subsets independently excluded; deletion and nonregularity checked
+ten counts Counter({(0, 1): 252, (0, 0): 61, (1, 0): 6})
+single maximum losses 283 of 319
+ten pair screen 188 17578 minimum (6, ((9, 5), (9, 13))) zero 0
+ten counts Counter({(0, 1): 378, (0, 0): 56, (1, 0): 6})
+single maximum losses 408 of 440
+ten pair screen 170 14365 minimum (0, ((4, 5), (10, 0))) zero 21
+blocked ten candidate ((4, 5), (18, 0)) o4 i5 i2 i4 
