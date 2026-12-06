@@ -1,0 +1,19 @@
+'SumnerLocal.ThreeArmBounds.Round93.initial' does not depend on any axioms
+'SumnerLocal.ThreeArmBounds.Round93.no_single_repair' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Round93.interior_first' does not depend on any axioms
+'SumnerLocal.ThreeArmBounds.Round93.parent_first' does not depend on any axioms
+R92 0 7 (8, 5, 10)
+R92 0 12 (6, 5, 9)
+R92 11 0 (5, 21, 23)
+R92 11 20 (5, 6, 9)
+No uniform reserve, both directions: 1 28 profiles
+No uniform reserve, both directions: 2 207 profiles
+No uniform reserve, both directions: 3 819 profiles
+No uniform reserve, both directions: 4 2124 profiles
+No uniform reserve, both directions: 5 4000 profiles
+R93 internal legal 33 improving 0
+R93 left legal 4 improving 0
+R93 right legal 5 improving 0
+Equality positions (index, left, right): [(1, 21, 0), (4, 0, 21), (5, 21, 0), (7, 0, 21), (8, 21, 0), (9, 21, 0), (10, 0, 21)]
+Two-step paths, via freed site, first witness: 25 22 [(6, 21, 0, 10, (5, 5, 9), (26, 5, 30))]
+Two-step paths, via freed site, first witness: 12 5 [(0, 8, 2, 13, (26, 4, 30), (25, 5, 30))]
