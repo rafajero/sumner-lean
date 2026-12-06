@@ -1,0 +1,19 @@
+'SumnerLocal.Round102.mixed_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.Round102.lift_reserve' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.Round102.Sharp.no_quartet' depends on axioms: [propext]
+'SumnerLocal.Round102.Sharp.two_leaf_exchange' depends on axioms: [propext]
+'SumnerLocal.Round102.Sharp.hypotheses' depends on axioms: [propext]
+'SumnerLocal.Round102.Sharp.first_minimum' depends on axioms: [propext]
+'SumnerLocal.Round102.Sharp.second_minimum' depends on axioms: [propext]
+direct audit {'one fails': 243098, 'two fail': 35, 'direct three': 35}
+(11, 22, 45, 51, 85, 98, 120) 7 446702 minimum 3 after3 0
+(11, 22, 45, 53, 85, 98, 120) 14 1123882 minimum 3 after3 0
+(11, 22, 45, 57, 85, 90, 98) 1 115870 minimum 3 after3 0
+(11, 22, 45, 57, 85, 98, 120) 3 1202810 minimum 3 after3 0
+(11, 22, 45, 77, 98, 113, 120) 2 126198 minimum 3 after3 0
+(11, 22, 45, 85, 98, 113, 120) 6 1644326 minimum 3 after3 0
+(11, 22, 45, 92, 98, 101, 113) 1 721580 minimum 3 after3 0
+(11, 22, 46, 53, 77, 89, 98) 1 5809 minimum 3 after3 0
+old bad 274
+old example 1058609 [(6, 2, 869), (4, 2, 4613), (6, 2, 5135), (6, 2, 8505)]
+((0, 1, 2, 4, 8, 12), (0, 1, 3, 4, 8, 12), [13], [2, 13], (True, True, True, False, False))

@@ -1,0 +1,33 @@
+# R102 · Reservas mistas no corte 24 dos sete pais
+
+Alvo público: SumnerUniversalTournamentConjecture.sumner_conjecture.R4.H2. Seja P um conjunto de sete vértices de um torneio finito. Supomos que cada par distinto de vértices do torneio tem sucessor comum em P. Uma reserva uniforme de tamanho 2j é um conjunto Z tal que cada vértice fora de Z aponta para pelo menos j vértices de Z. O corte conta os arcos que saem de P.
+
+**Resultado auxiliar.** Se o corte tem no máximo 24 arcos, existe uma reserva de quatro ou seis vértices usando no máximo três exteriores. Pode-se escolher uma reserva em que pelo menos metade dos vértices pertencem a P. O número três é ótimo para essa disjunção. Para corte até 23 aplica-se a R101. A prova do caso 24 combina classificação finita e transporte para hospedeiros de qualquer ordem. As afirmações valem na orientação dual invertendo todas as setas.
+
+## Classificação e critério
+
+Pela redução das R90/R101, rotulamos P de 0 a 6 pelo torneio de diferenças 1,2,4 módulo 7. Um exterior com tipo S (conjunto de seus sucessores em P) custa 7−|S| arcos. Tipos repetidos têm o mesmo efeito sobre as reservas internas. Se um tipo de custo positivo se repetisse, poderíamos retirar uma realização e manter uma obstrução interna com corte inferior a 24, contradizendo a R101. O mesmo argumento exclui tipos positivos que não eliminam nenhum dos candidatos internos. Tipos de custo zero são cópias de P como conjunto de sucessores e podem ter qualquer multiplicidade. As orientações entre exteriores são livres, pois a cobertura de pares depende apenas dos sucessores em P.
+
+O programa cut102.py enumera os tipos compatíveis que eliminam todos os 21 candidatos internos de quatro ou seis sítios. Há 1.036 configurações rotuladas, em 50 classes pelo grupo de 21 simetrias internas. Em todas há três tipos distintos de tamanho três e quatro de tamanho quatro. Uma segunda enumeração em audit102.py usa 4a+3b=24, onde a,b contam esses tamanhos, e testa as combinações possíveis independentemente da ramificação. As listas coincidem.
+
+Para uma reserva com j=2 ou 3 e um exterior w, fixe I contido em P de tamanho 2j−1. Cada vértice x fora de I e diferente de w deve ter d=|N⁺(x)∩I| pelo menos j ou então d=j−1 e x→w. Se faltarem dois apoios, a escolha falha. A verificação inclui os pais omitidos, cuja relação com w já é conhecida pelo tipo dele. Para vários exteriores escolhidos vale a mesma contagem somando os arcos favoráveis. Isso fundamenta o teste exaustivo em orient102.py e three102.py.
+
+## Orientações, resultado e limites
+
+Os sete exteriores positivos têm 21 arcos entre si. Para cada representante testamos todas as 2²¹ orientações, codificadas em um conjunto de bits. Cada candidato cobre as orientações que cumprem as exigências de todas as linhas exteriores à reserva. União e complemento dos conjuntos de bits contam as orientações cobertas ou restantes. No exemplo da R101 (ordem dos tipos 69,22,44,15,51,99,89), um exterior basta em 2.096.878 orientações e falha em 274. Na orientação 1058609 não há reserva dos tamanhos testados com zero ou um exterior, mas o quarteto {0,2,9,12} serve.
+
+Por um representante de cada classe e por orientação dos exteriores numerados, há 104.857.600 testes. 243.098 falham com até um exterior; somente duas das 50 classes têm garantia com um. Dessas falhas, só 35 testes, distribuídos por oito classes, continuam sem reserva com até dois exteriores. Todos os 35 têm um sexteto com três pais e três exteriores. Para cada um, audit102.py reconstrói a matriz e enumera diretamente os subconjuntos. Em classes.tsv os campos são as sete máscaras de tipo, em ordem de numeração dos exteriores 7–13, seguidas das quantidades de orientações que falham com até um e até dois exteriores. O bit k da orientação vale 1 quando o menor índice aponta para o maior no k-ésimo par exterior em ordem lexicográfica, começando em 0.
+
+Cada reserva exibida na prova universal de três exteriores contém pelo menos j pais: para até dois exteriores isso já vale para ambos os tamanhos; nos 35 casos restantes usamos um sexteto. Todos os exteriores de custo zero apontam para todos esses pais. A mesma escolha continua válida para qualquer quantidade de vértices adicionais e qualquer orientação dos seus outros arcos. Quando se dispõe de três folhas do mesmo sentido e da indução usual para a poda, retiram-se j folhas conforme o tamanho da reserva. Após retirar 2j sítios do hospedeiro de ordem 2n−2, restam 2(n−j)−2 sítios. A cópia podada se instala fora da reserva e cada pai tem pelo menos j destinos na reserva, suficientes para recolocar as j folhas por escolhas distintas. A possibilidade de receber apenas um sexteto importa quando há só duas folhas disponíveis.
+
+## Exemplo ótimo e troca de núcleo
+
+No representante (11,22,45,51,85,98,120), orientação 446702, o hospedeiro de 14 vértices não tem quarteto uniforme algum nem sexteto com até dois exteriores. O sexteto {2,4,5,7,8,9} funciona. Assim o ramo condicional de um exterior universal falhou, e o teste de dois exteriores resolveu a primeira instância, mas não todas.
+
+Tratamos também a lacuna de duas folhas nesse segundo hospedeiro. Uma árvore de oito vértices tem duas folhas de saída no primeiro vértice de uma espinha de seis, com arcos consecutivos nas direções →,→,→,←,←. Na cópia (0,1,2,4,8,12), a única posição livre que recebe seta de 0 é 13. Se a primeira folha ocupa 13, a segunda fica bloqueada. A cópia (0,1,3,4,8,12) é legal com os mesmos pais e a mesma primeira folha e libera 2 para a segunda. É uma troca entre cópias efetivamente atingidas; a existência universal dessa troca para árvores com só duas folhas disponíveis continua aberta.
+
+## Validação
+
+Com as rodadas 91 e 101 em pastas irmãs, executar python cut102.py, python orient102.py, python three102.py, python audit102.py e python copies102.py. Lean 4.8 com Mathlib do projeto e as dependências das R45/R97: compilar Sumner_Mixed102.lean e Sumner_Sharp102.lean. O primeiro formaliza o teste exato para um exterior e o transporte da reserva para um torneio maior. O segundo certifica as duas matrizes concretas, as hipóteses de corte e cobertura, os limites de um e dois exteriores, a ausência de quarteto no exemplo ótimo e a troca de núcleo. O censo das 50 classes e a garantia de três exteriores usam enumeração externa; o enunciado público completo permanece aberto.
+
+Consultados os lemas de poda e reserva das R86–R90, a classificação e os certificados da R101, os lemas de filtro e cardinalidade de Finset da Mathlib e o registro público de R4.H2. Próximo alvo: no corte 24 com apenas duas folhas disponíveis, caracterizar quando uma troca legal do núcleo libera uma segunda vaga no pai, usando primeiro os hospedeiros sem quarteto.
