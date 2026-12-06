@@ -1,0 +1,18 @@
+orbit 1 1521520
+orbit 7 31
+orbit 21 4975593
+tested 105639820 catalog cleared 39887
+tested 369370 catalog cleared 168
+Counter({('keep', 0, 'repair 1', True): 25767, ('keep', 0, 'repair 1', False): 6254, ('keep', 0, 'profile changed', False): 5758, ('keep', 0, 'repair 2', False): 1576, ('keep', 0, 'core lost', False): 427, ('invert', 1, 'repair 1', False): 68, ('keep', 0, 'blocked', False): 42, ('invert', 1, 'blocked', False): 40, ('invert', 1, 'repair 2', False): 30, ('keep', 1, 'repair 1', False): 21, ('keep', 1, 'profile changed', False): 21, ('keep', 1, 'repair 1', True): 21, ('invert', 1, 'repair 1', True): 21, ('invert', 0, 'repair 2', False): 5, ('invert', 1, 'core lost', False): 2, ('invert', 0, 'profile changed', False): 1, ('invert', 1, 'profile changed', False): 1})
+reserve-free by state Counter({'repair_1': 924, 'profile_changed': 21, 'core_lost': 21}) simple repair multiplicities Counter({3: 840, 1: 63, 22: 21}) unique representatives [([(0, 18), (17, 18), (5, 21)], (0, 21)), ([(3, 17), (9, 19), (5, 21)], (0, 21)), ([(3, 17), (9, 20), (5, 21)], (0, 21))]
+complete search: triples, old catalog gone, states, blocked by quartet flag 106009190 40055 Counter({'repair_1': 32152, 'profile_changed': 5781, 'repair_2': 1611, 'core_lost': 429, 'blocked': 82}) Counter({0: 42, 1: 40})
+shared outgoing octets in two exceptional representatives 14
+Independent exact absence, both signs and all sizes: 966 triples
+'SumnerLocal.Round98.transport_toggles' depends on axioms: [Quot.sound, propext]
+'SumnerLocal.Round98.support_transport' depends on axioms: [Quot.sound, propext]
+'SumnerLocal.Round98.initial_deficit' depends on axioms: [propext]
+'SumnerLocal.Round98.family_witnesses' depends on axioms: [propext]
+'SumnerLocal.Round98.family_repair' depends on axioms: [propext]
+'SumnerLocal.Round98.Block.blocked_1' depends on axioms: [propext]
+'SumnerLocal.Round98.Block.blocked_16' depends on axioms: [propext]
+'SumnerLocal.Round98.repair_list' depends on axioms: [propext]
