@@ -1,0 +1,14 @@
+'SumnerLocal.ThreeArmBounds.Round92.repair_of_degree_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+No uniform reserve, both directions: 1 28 profiles
+No uniform reserve, both directions: 2 210 profiles
+No uniform reserve, both directions: 3 882 profiles
+No uniform reserve, both directions: 4 2499 profiles
+No uniform reserve, both directions: 5 5251 profiles
+Legal, improving, first repair: 86 46 [(3, 24)]
+Legal, improving, first repair: 14 10 [(0, 4)]
+Legal, improving, first repair: 10 7 [(11, 4)]
+Neutral sites, maximum compatible-degree sum: 21 38
+Legal, improving, first repair: 47 0 []
+Legal, improving, first repair: 7 6 [(0, 7)]
+Legal, improving, first repair: 20 19 [(11, 0)]
+Neutral sites, maximum compatible-degree sum: 21 21
