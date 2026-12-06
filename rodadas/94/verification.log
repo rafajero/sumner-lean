@@ -1,0 +1,19 @@
+'SumnerLocal.ThreeArmBounds.Round94.chain_of_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Round94.erase_quota' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Round94.chain_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.Round94.Cert.split_block' depends on axioms: [propext]
+'SumnerLocal.Round94.Cert.deep_start' depends on axioms: [propext]
+'SumnerLocal.Round94.Cert.deep_block' depends on axioms: [propext]
+'SumnerLocal.Round94.Cert.deep_repair' depends on axioms: [propext]
+chain 6 10 0 [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+chain 8 2 11 [8]
+other [(8, 8, 11, 3), (8, 8, 11, 11), (9, 11, 0, 8)]
+Distance, distinct spines, extensible: 1 37 0
+Distance, distinct spines, extensible: 2 939 0
+Auxiliary intermediate/final: (4, 4, 6)
+Auxiliary intermediate/final: (4, 4, 6)
+Auxiliary intermediate/final: (26, 5, 28)
+Equality positions (index, left, right): [(1, 21, 0), (4, 1, 20), (5, 20, 1), (7, 1, 20), (8, 21, 0), (10, 0, 21)]
+Distance, distinct spines, extensible: 1 41 0
+Distance, distinct spines, extensible: 2 1136 487
+All uniform reserves excluded, both signs, j=1..5.
