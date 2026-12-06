@@ -1,0 +1,40 @@
+# R101 — Raio quatro no perfil (5,5,9) e sete pais
+
+Alvo público: SumnerUniversalTournamentConjecture.sumner_conjecture.R4.H2. O primeiro resultado é um censo para uma espinha e um hospedeiro fixos. O segundo independe da ordem do torneio, sob a hipótese de cobertura abaixo.
+
+## 1–6. Raio quatro
+
+Usamos a árvore de 22 vértices, a espinha prescrita do primeiro torneio de 42 vértices da R96 e as 319 reservas de dez da R98. Por R100 basta considerar quatro inversões distintas que eliminem todo o catálogo e nas quais desfazer qualquer uma restaure um membro do catálogo.
+
+1. Uma inversão só pode restaurar uma reserva falha se cruzar sua fronteira na orientação favorável, com um único exterior deficiente e exatamente um apoio faltante nesse exterior. Isso também basta. A identidade de contagem para uma linha foi formalizada em restore_iff. Reciprocamente, uma reserva presente só pode ser destruída retirando um apoio de um exterior que está exatamente na quota.
+2. Percorremos os representantes de todas as triplas de arcos da R98. Para cada tripla que ainda conserva algum deceto original, intersectamos as listas de arcos críticos de todos os decetos sobreviventes. Atualizamos a contribuição de uma linha sempre que as inversões mudam o seu conjunto de apoios. Excluímos os três arcos já usados. Reavaliamos todos os decetos no resultado: a quarta inversão pode também recriar uma reserva antes destruída. Por fim exigimos que nenhum dos quatro predecessores conste na lista completa das 40.055 triplas que eliminam o catálogo. Canonizamos pela rotação dos sítios 21–41. O teste da soma dos pesos retorna 13.787.000 extensões marcadas = 4 × 3.446.750 quádruplas; 190.870 órbitas distintas. Um cálculo independente, testando diretamente todas as linhas e todos os predecessores em 1.820 quádruplas sobre 16 arcos, concorda membro a membro, com 45 resultados positivos. Verificadas a simetria da matriz e a estabilidade do catálogo.
+3. As classes a seguir são mutuamente exclusivas conforme a ordem dos testes. Contagens em representantes e, entre parênteses, com os pesos das órbitas: espinha perdida 10.068 (133.768), perfil alterado 58.714 (1.066.734), critério de ponta com folga 38.484 (770.964), outro reparo em uma mudança 40.667 (808.747), reparo mínimo em duas 40.632 (646.032), bloqueio até duas 2.305 (20.505). Uma mudança é legal e modifica uma posição da espinha; a de distância dois passa por uma espinha legal.
+4. Nos 2.305 representantes bloqueados, a busca exata R98 por reservas de tamanhos 2,4,6,8,10 nos dois sentidos sempre encontra testemunha. Os números de representantes por menor tamanho são 1, 1.090, 426, 358, 430. A tabela witnesses.tsv dá quatro índices de arco i<j codificados por j(j−1)/2+i, o peso, tamanho, sentido e máscara da reserva. Cada testemunha foi checada diretamente contra a matriz reconstruída. Nenhuma declaração de ausência total requereu o verificador independente de R98.
+5. Não apareceu uma instância residual a certificar.
+6. A R98 e as rodadas anteriores cobrem zero a três inversões. A R100 cobre quatro quando algum predecessor já elimina o catálogo. Esta rodada cobre o complemento relevante. Portanto, até quatro inversões distintas a partir deste hospedeiro, toda configuração que conserva a espinha e o perfil prescrito tem um reparo a distância no máximo dois ou uma reserva uniforme dos tamanhos testados. Um residual local, se existir, requer pelo menos cinco inversões. Essa conclusão é uma verificação finita externa ao Lean.
+
+## 7. Sete pais e extensão sob a cota indutiva
+
+**Teorema auxiliar.** Num torneio finito, seja P um conjunto de sete sítios tal que todo par de vértices distintos do torneio tenha sucessor comum em P. Se saem de P no máximo 23 arcos, existe Z contido em P, de tamanho 4 ou 6, para o qual cada vértice fora de Z tem pelo menos |Z|/2 sucessores em Z. O limite 23 é ótimo para essa conclusão interna. Inverter todas as setas dá a versão de entrada. Na aplicação da R90 com ao menos três folhas do mesmo sentido e indução disponível para a poda, pode-se reservar quatro para duas folhas ou seis para três. Isto estende o tratamento dos cortes de 13 a 23.
+
+**Redução a uma tabela de sete pontos.** Pela classificação da R90 (regularidade da R87 e classificação das 240 rotulações), P é o torneio cíclico de diferenças 1,2,4. Para um exterior x, ponha S(x)=N⁺(x)∩P. O tipo S deve encontrar a vizinhança de saída interna de cada ponto de P. Dois tipos realizados por exteriores distintos têm interseção não vazia. Cada realização custa 7−|S| arcos no corte. Podemos suprimir tipos repetidos para obter uma cota inferior. Há 64 tipos permitidos e 21 reservas que já satisfazem todas as linhas internas: 14 quartetos e sete sextetos. Um exterior de tipo S elimina Z exatamente quando 2|Z∩S|<|Z|. Só tipos de tamanho três ou quatro podem eliminar algum desses candidatos; só os sete tipos de tamanho três podem eliminar sextetos.
+
+**Cota inferior auditável.** Para cada um dos 128 subconjuntos dos sete tipos triplos, calculamos os Z que eles eliminam. Em 64 escolhas sobra um sexteto. Nas demais, usamos um conjunto de quartetos sobreviventes no qual cada tipo de tamanho quatro compatível com os triplos escolhidos pode eliminar no máximo um quarteto. Para eliminar todos, são necessárias pelo menos tantas realizações de tipos quádruplos quantos quartetos nesse conjunto. Quatro vezes o número de tipos triplos mais três vezes essa cota inferior é sempre pelo menos 24. As tabelas de tipos, incidências, os 128 certificados e o exemplo de igualdade foram verificados pelo kernel Lean. O transporte da tabela para um torneio arbitrário é o argumento matemático acima. Um segundo cálculo, por ramificação sobre o primeiro candidato ainda não eliminado, dá o mínimo 24 independentemente dos certificados de quartetos.
+
+**Igualdade.** Acrescente sete exteriores com os tipos (máscaras binárias na ordem 0–6) 69,22,44,15,51,99,89. Oriente os arcos entre exteriores em qualquer ordem. A cobertura de pares mistos e de pares de exteriores é garantida pelas interseções verificadas. O corte vale 24 e todas as 21 reservas internas falham. Isto deixa aberta a possibilidade de uma reserva que use vértices exteriores ou de uma troca da cópia podada.
+
+**Troca de ponta em cópias realmente atingíveis.** Formalizamos many_choices: sobre um mesmo núcleo, se pelo menos k+1 destinos livres são legais e cada um dá à ponta móvel ao menos 2k vagas, então algum deles funciona, desde que a ponta fixa já cumpra a quota k. Se todos falhassem, o lema R100 colocaria todos esses destinos entre os exatamente k apoiadores da ponta fixa. No exemplo R90 com sete pais elegíveis, a vizinhança do vértice adjacente limita a quatro o número de alternativas sobre um núcleo fixo em cada sentido; o limite é atingido para cada um dos sete pais opostos, com a folga da R100 e cópias que estendem. Portanto, para k=5, a mera existência de sete pais atingíveis ao variar o núcleo não garante as seis alternativas simultâneas do novo lema. Segue aberta a escolha da cópia apenas pela hipótese indutiva usual.
+
+## Reprodução
+
+Usar as pastas R90–R100 como nas rodadas anteriores. Reutilizar o arquivo binário de órbitas e concatenar as listas keep e invert da R98. catalog101.txt contém as 42 linhas da matriz (uma linha de texto) e os 319 pares de sentido e máscara. Para D um diretório temporário:
+```sh
+g++ -O3 -std=c++17 enumerate101.cpp -o "$D/enum"
+"$D/enum" "$ORBITS98" "$CLEARED98" <catalog101.txt >"$D/quads"
+python screen101.py "$D/quads" catalog101.txt "$D/jobs"
+"$RESERVE98" <"$D/jobs" >"$D/reslog"
+python reserves101.py "$D"
+python seven101.py
+python packing101.py
+```
+Compilar os três arquivos Lean com Lean 4.8, Mathlib do projeto e os .olean de Sumner_Cert97, Sumner_TwoLeafPools e Sumner_Endpoint100. Ver verification.log. Consultados a redução no Left to Solve, os resultados R87–R91 e R96–R100, e os lemas de cardinalidade de Finset da Mathlib. O próximo alvo é a primeira obstrução interna no corte 24: classificar os tipos de custo mínimo e testar reservas com um exterior ou cópias com núcleos diferentes. O teorema principal permanece aberto.

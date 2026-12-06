@@ -1,0 +1,27 @@
+'SumnerLocal.Round101.restore_iff' depends on axioms: [Classical.choice, propext, Quot.sound]
+'SumnerLocal.Round101.Seven.tables' depends on axioms: [propext]
+'SumnerLocal.Round101.Seven.table_values' depends on axioms: [propext]
+'SumnerLocal.Round101.Seven.lower_certificate' depends on axioms: [propext]
+'SumnerLocal.Round101.Seven.sharp' depends on axioms: [propext]
+'SumnerLocal.Round101.many_choices' depends on axioms: [propext, Quot.sound, Classical.choice]
+quadruples 3446750 orbits 190870 marked predecessors 13787000
+independent restricted audit 1820 45
+representatives Counter({'profile changed': 58714, 'repair 1': 40667, 'repair 2': 40632, 'endpoint criterion': 38484, 'core lost': 10068, 'blocked': 2305}) weighted Counter({'profile changed': 1066734, 'repair 1': 808747, 'endpoint criterion': 770964, 'repair 2': 646032, 'core lost': 133768, 'blocked': 20505})
+minimum reserve size by representative [(2, 1), (4, 1090), (6, 426), (8, 358), (10, 430)] weighted [(2, 21), (4, 4490), (6, 3326), (8, 3778), (10, 8890)]
+cut budget 12 obstruction None
+cut budget 13 obstruction None
+cut budget 14 obstruction None
+cut budget 15 obstruction None
+cut budget 16 obstruction None
+cut budget 17 obstruction None
+cut budget 18 obstruction None
+cut budget 19 obstruction None
+cut budget 20 obstruction None
+cut budget 21 obstruction None
+cut budget 22 obstruction None
+cut budget 23 obstruction None
+cut budget 24 obstruction [69, 22, 44, 15, 51, 99, 89]
+internally feasible reserves 21 admissible exterior types 64
+side 0 cut 112 capacity 4 attained [4, 4, 4, 4, 4, 4, 4] last certificate (36, [4, 10, 16, 28], [0, 1, 5, 6, 2, 3, 18, 19, 7, 8])
+side 1 cut 133 capacity 4 attained [4, 4, 4, 4, 4, 4, 4] last certificate (40, [0, 18, 30, 36], [12, 13, 1, 2, 19, 3, 20, 5, 21, 4])
+packing audit [((3, 4), 7), ((4, 3), 28), ((5, 2), 21), ((6, 0), 7), ((7, 0), 1)] six-site survivor 64
