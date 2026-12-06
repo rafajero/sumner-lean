@@ -1,0 +1,7 @@
+'SumnerLocal.ThreeArmBounds.Round91.allocation_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Round91.swap_quota' depends on axioms: [propext, Quot.sound, Classical.choice]
+Ordered distinct endpoints: 1722 endpoint-excluded minima: (18, 18, 26)
+R90 rotations: 7 x (17,15,25); arbitrary spine lower bounds: (8,8,16)
+Common ten internal images for single-parent switches: 147 left
+Common ten internal images for single-parent switches: 147 right
+All 49 joint endpoint pairs realized.
