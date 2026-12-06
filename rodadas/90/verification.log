@@ -1,0 +1,14 @@
+'SumnerLocal.ThreeArmBounds.Pivot.Round90.common_point' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round90.four_at_center' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round90.cut_at_most_twelve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round90.swap_score' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SumnerLocal.ThreeArmBounds.Pivot.Round90.Residual.embeddings' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Round90.Residual.degree_classes' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Round90.Residual.parent_images' depends on axioms: [propext, Quot.sound]
+'SumnerLocal.ThreeArmBounds.Pivot.Round90.Residual.covers_both' depends on axioms: [propext, Quot.sound]
+Four-site orbit representatives and sizes: {(0, 8, 9, 11): 7, (7, 8, 9, 11): 7}
+Equality: 240 labeled bases, 7 triple configurations x 8 tournaments; minimum five-plus-one reserves: 3
+Six-site orbit representatives and sizes: {(0, 1, 3, 9, 11, 12): 7, (0, 1, 9, 10, 11, 12): 21, (0, 8, 9, 10, 11, 12): 21, (7, 8, 9, 10, 11, 12): 7}
+Sign 0 profiles excluded at j=1..5: [28, 210, 924, 2954, 7420]
+Sign 1 profiles excluded at j=1..5: [28, 210, 924, 2954, 7420]
+22-vertex tree embeds at all seven eligible sites per sign. Host scores: Counter({21: 14, 20: 14, 22: 7, 19: 7})
