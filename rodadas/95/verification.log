@@ -1,0 +1,50 @@
+'SumnerLocal.Round95.Cert.identical_viable_chains' depends on axioms: [propext]
+'SumnerLocal.Round95.Cert.start' depends on axioms: [propext]
+'SumnerLocal.Round95.Cert.deep_block' depends on axioms: [propext]
+'SumnerLocal.Round95.Cert.deep_repair' depends on axioms: [propext]
+'SumnerLocal.Round95.Cert.large_reserves' depends on axioms: [propext]
+'SumnerLocal.Round95.repeated_blockers' depends on axioms: [propext, Quot.sound]
+Size 2: excluded both signs on 861 subsets.
+Size 4: excluded both signs on 111930 subsets.
+Size 6: excluded both signs on 5245786 subsets.
+single flips Counter({('repair 1', 'o4 o5 o3'): 42, ('blocked', 'o4 o5 o3'): 4, ('blocked', 'o5 o3 o4 i4 i3 i5'): 2, ('blocked', 'o4 o5 o3 i4 i3 i5'): 2, ('repair 2', 'o5 o4'): 2, ('repair 1', 'o5 o4'): 2, ('blocked', 'o4 o5'): 1, ('repair 2', 'o4 o5 o3 i5'): 1, ('repair 2', 'o3 o5 o4 i5'): 1, ('repair 1', 'o5 o3 o4 i2 i4'): 1, ('repair 2', 'o4 o5 i5'): 1, ('blocked', 'o5 o3 o4 i4 i5'): 1, ('blocked', 'o4 o5 o3 i5 i3'): 1, ('core lost', 'o4 o5 o3 i5 i4'): 1, ('blocked', 'o2 o4 o3 o5'): 1, ('blocked', 'o3 o5 o4 i5'): 1, ('blocked', 'o3 o5 o4'): 1, ('repair 1', 'o4 o5'): 1, ('repair 2', 'o5 o3 o4'): 1, ('blocked', 'o5 o3 o4 i5'): 1, ('blocked', 'o2 o3 o4 o5 i5'): 1, ('core lost', 'o5 o3 o4 i5'): 1})
+single representatives {(1, 5): ('blocked', 'o4 o5'), (1, 10): ('blocked', 'o4 o5 o3'), (2, 5): ('blocked', 'o4 o5 o3'), (2, 10): ('repair 2', 'o4 o5 o3 i5'), (6, 10): ('blocked', 'o5 o3 o4 i4 i3 i5'), (6, 18): ('blocked', 'o5 o3 o4 i4 i3 i5'), (7, 10): ('blocked', 'o4 o5 o3 i4 i3 i5'), (7, 18): ('blocked', 'o4 o5 o3 i4 i3 i5'), (8, 0): ('repair 2', 'o3 o5 o4 i5'), (8, 5): ('repair 2', 'o5 o4'), (9, 5): ('repair 2', 'o5 o4'), (9, 10): ('repair 1', 'o5 o3 o4 i2 i4'), (11, 0): ('repair 2', 'o4 o5 i5'), (11, 18): ('blocked', 'o5 o3 o4 i4 i5'), (12, 0): ('blocked', 'o4 o5 o3 i5 i3'), (12, 18): ('core lost', 'o4 o5 o3 i5 i4'), (13, 0): ('blocked', 'o2 o4 o3 o5'), (13, 18): ('blocked', 'o4 o5 o3'), (14, 5): ('repair 1', 'o5 o4'), (14, 18): ('blocked', 'o3 o5 o4 i5'), (15, 5): ('repair 1', 'o5 o4'), (15, 18): ('blocked', 'o3 o5 o4'), (16, 5): ('repair 1', 'o4 o5'), (16, 18): ('blocked', 'o4 o5 o3'), (17, 5): ('repair 2', 'o5 o3 o4'), (17, 18): ('blocked', 'o5 o3 o4 i5'), (19, 0): ('blocked', 'o2 o3 o4 o5 i5'), (19, 10): ('core lost', 'o5 o3 o4 i5'), (21, 0): ('repair 1', 'o4 o5 o3'), (21, 5): ('repair 1', 'o4 o5 o3')}
+arc and changed chain records (1, 5) [(4, 0)]
+arc and changed chain records (1, 10) []
+arc and changed chain records (2, 5) []
+arc and changed chain records (2, 10) []
+arc and changed chain records (6, 10) [(6, 0), (6, 11)]
+arc and changed chain records (6, 18) [(2, 0), (2, 11)]
+arc and changed chain records (7, 10) [(6, 0), (6, 11)]
+arc and changed chain records (7, 18) [(2, 0), (2, 11)]
+arc and changed chain records (8, 0) [(8, 11), (9, 0), (9, 11)]
+arc and changed chain records (8, 5) [(1, 0), (1, 11)]
+arc and changed chain records (9, 5) [(1, 0), (1, 11)]
+arc and changed chain records (9, 10) [(6, 0), (6, 11)]
+arc and changed chain records (11, 0) [(9, 0), (9, 11), (10, 11)]
+arc and changed chain records (11, 18) [(2, 0), (2, 11), (3, 0), (3, 11)]
+arc and changed chain records (12, 0) []
+arc and changed chain records (12, 18) []
+arc and changed chain records (13, 0) [(9, 0), (9, 11)]
+arc and changed chain records (13, 18) [(2, 0), (2, 11)]
+arc and changed chain records (14, 5) [(1, 0), (1, 11), (2, 0)]
+arc and changed chain records (14, 18) [(2, 0), (2, 11)]
+arc and changed chain records (15, 5) [(1, 0), (1, 11), (2, 0)]
+arc and changed chain records (15, 18) [(2, 0), (2, 11)]
+arc and changed chain records (16, 5) [(1, 0), (1, 11), (2, 0)]
+arc and changed chain records (16, 18) [(2, 0), (2, 11)]
+arc and changed chain records (17, 5) [(1, 11), (10, 0)]
+arc and changed chain records (17, 18) []
+arc and changed chain records (19, 0) []
+arc and changed chain records (19, 10) []
+arc and changed chain records (21, 0) [(8, 11), (9, 0), (9, 11), (10, 11)]
+arc and changed chain records (21, 5) [(1, 0), (1, 11)]
+selected example: distinct spines at exact distances 1 and 2 37 944
+chain 1 0 candidates [4] row sizes [5, 5, 9, 4, 5, 7] quota feasible False
+chain 3 0 candidates [11] row sizes [5, 5, 9, 5, 5, 9] quota feasible False
+chain 3 11 candidates [11] row sizes [5, 5, 9, 5, 27, 31] quota feasible True
+chain 4 11 candidates [3] row sizes [6, 6, 10, 5, 22, 26] quota feasible True
+chain 6 11 candidates [3, 8, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41] row sizes [5, 5, 9, 5, 5, 9] quota feasible False
+chain 10 11 candidates [14] row sizes [6, 5, 10, 5, 4, 7] quota feasible False
+chain destinations [3, 4, 8, 11, 14, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41] quadruples 2823 1 [(0, 5, 10, 18)]
+small pairs Counter({'repair 2': 111, 'repair 1': 94, 'core lost': 53, 'blocked o5 o3 o4 i4 i3 i5': 11, 'blocked o4 o5 o3 i4 i3 i5': 8, 'blocked o2 o3 o4 o5 i5': 8, 'blocked o4 o5 o3': 7, 'blocked o3 o5 o4 i5': 7, 'blocked o5 o3 o4 i5': 4, 'blocked o5 o3 o4 i3 i4 i5': 4, 'blocked o5 o3 o4 i4 i5 i3': 4, 'blocked o2 o3 o4 o5 i4 i3 i5': 4, 'blocked o4 o5': 3, 'blocked o2 o3 o4 o5': 3, 'blocked o3 o5 o4 i4 i3 i5': 3, 'blocked o5 o3 o4 i4 i5': 3, 'blocked o5 o4 o3 i4 i3 i5': 2, 'blocked o4 o5 o3 i5 i3': 2, 'blocked o3 o5 o4': 2, 'blocked o4 o5 o3 i4 i5 i3': 2, 'blocked o2 o4 o3 o5 i4 i3 i5': 2, 'blocked o3 o5 o4 i4 i5 i3': 2, 'blocked o5 o3 o4 o2 i4 i3 i5': 2, 'blocked o3 o5 o4 o2 i4 i5 i3': 2, 'blocked o3 o5 o4 o2 i4 i3 i5': 2, 'blocked o4 o5 o3 o2 i4 i3 i5': 2, 'blocked o3 o4 o5 i5 i3': 2, 'blocked o5 o4 i4 i3 i5': 1, 'blocked o4 o5 i4 i3 i5': 1, 'blocked o5 o4 o3 i4 i5': 1, 'blocked o4 o5 i5 i3': 1, 'blocked o4 o5 i5': 1, 'blocked o5 o4 i5': 1, 'blocked o2 o4 o3 o5': 1, 'blocked o4 o2 o3 o5': 1, 'blocked o3 o4 o5 o2 i5': 1, 'blocked o5 o2 o3 o4 i4 i3 i5': 1, 'blocked o5 o4 o2 o3 i4 i3 i5': 1, 'blocked o5 o3 o4 i5 i4 i3': 1, 'blocked o5 o4 o2 o3 i5 i4': 1, 'blocked o5 o3 o4 i2 i3 i5 i4': 1, 'blocked o3 o5 o4 i5 i4': 1, 'blocked o3 o5 o4 i4 i5': 1, 'blocked o5 o3 o4 i5 i4': 1, 'blocked o2 o3 o4 o5 i4 i5': 1, 'blocked o2 o4 o3 o5 i3 i5': 1, 'blocked o5 o4 o3 i3 i5': 1, 'blocked o4 o5 o3 o2 i5 i3': 1, 'blocked o4 o3 o5 i5': 1, 'blocked o4 o5 o2 o3 i5 i3 i4': 1, 'blocked o5 o2 o4 o3': 1, 'blocked o2 o4 o5 o3 i5': 1, 'blocked o2 o4 o3 o5 i5': 1, 'blocked o3 o5 o4 o2 i5': 1, 'blocked o3 o5 o4 o2': 1, 'blocked o4 o5 o3 o2': 1})
