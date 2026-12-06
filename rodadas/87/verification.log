@@ -1,0 +1,10 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Compiled six modules with project Lean 4.8.0, warnings treated as errors.
+Distinct axioms: ['Classical.choice', 'Quot.sound', 'propext']
+Axiom audit passed for all 313 public theorems.
+Kernel replay succeeded for 2136 declarations in the round-87 modules.
+Compiler-only auxiliaries excluded: 3370. No checked declaration depends on them.
+Seven eligible sites, 21 unique common successors by pair, 28 of 35 triples missed.
+21 positive copies check all 63 prescribed choices; 7 other cores have one slot for two leaves.
+Seven individual reversals in spine order, r=s=3, n=23, target=44.
+Rooted Dross–Havet estimates: [47, 48, 46, 46, 46, 48, 48] and certified pivot bounds: [36, 38, 36, 36, 36, 37, 39]
